@@ -237,9 +237,12 @@
         <button id="exportBtn" onclick="toggleExportMenu(event)" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 hover:text-white text-xs px-3 py-1.5 rounded-lg font-medium transition-colors" title="Download the whole book">
           ⬇ <span id="exportBtnLabel" class="hidden sm:inline">Export Book</span>
         </button>
-        <div id="exportMenu" class="hidden absolute right-0 mt-1 w-56 bg-slate-900 border border-slate-700 rounded-lg shadow-2xl overflow-hidden z-50 text-xs">
+        <div id="exportMenu" class="hidden absolute right-0 mt-1 w-64 bg-slate-900 border border-slate-700 rounded-lg shadow-2xl overflow-hidden z-50 text-xs">
           <button onclick="exportBook('epub')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200">
             📘 EPUB <span class="text-slate-400">— for e-readers</span>
+          </button>
+          <button onclick="exportBook('epub-kdp')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
+            📗 EPUB for KDP <span class="text-slate-400">— 10pt text, plain contents page</span>
           </button>
           <button onclick="exportBook('pdf')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
             📄 PDF <span class="text-slate-400">— opens print, choose "Save as PDF"</span>
@@ -2595,9 +2598,9 @@ ${manuscript}`;
       try {
         label.innerText = "Loading chapters...";
         const chapters = await loadBookChapters(book, (n, t) => { label.innerText = `Loading ${n}/${t}...`; });
-        label.innerText = format === 'epub' ? "Building EPUB..." : format === 'md' ? "Building Markdown..." : "Preparing PDF...";
-        if (format === 'epub') {
-          await exportEpub(book, chapters);
+        label.innerText = format.startsWith('epub') ? "Building EPUB..." : format === 'md' ? "Building Markdown..." : "Preparing PDF...";
+        if (format === 'epub' || format === 'epub-kdp') {
+          await exportEpub(book, chapters, { kdp: format === 'epub-kdp' });
         } else if (format === 'md') {
           exportMarkdown(book, chapters);
         } else {
@@ -2630,7 +2633,11 @@ ${manuscript}`;
       downloadBlob(new Blob([md], { type: 'text/markdown;charset=utf-8' }), `${slugify(book.title)}.md`);
     }
 
-    async function exportEpub(book, chapters) {
+    // options.kdp: Amazon KDP version - 10pt body text, and a plain-text contents page
+    // (no hyperlinks). The required EPUB navigation file is still included for Kindle's
+    // "Go To" menu, but it is kept out of the reading order so it isn't shown as a page.
+    async function exportEpub(book, chapters, options = {}) {
+      const kdp = !!options.kdp;
       await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js");
       const zip = new JSZip();
       const addFile = zip.file.bind(zip);
@@ -2661,7 +2668,7 @@ ${body}
   </rootfiles>
 </container>`);
 
-      zip.file("OEBPS/style.css", `body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; margin: 0 5%; }
+      zip.file("OEBPS/style.css", `body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; margin: 0 5%;${kdp ? ' font-size: 10pt;' : ''} }
 h1.chapter-title { text-align: center; margin: 3em 0 1.5em; font-size: 1.6em; page-break-before: always; }
 p { margin: 0; text-indent: 1.5em; text-align: justify; }
 h1 + p, hr + p, blockquote + p, .first { text-indent: 0; }
@@ -2672,8 +2679,9 @@ blockquote { margin: 1em 2em; font-style: italic; }
 .title-page h1 { font-size: 2.2em; margin-bottom: 0.5em; }
 .title-page .author { font-size: 1.2em; }
 .title-page .tagline { font-size: 1.15em; font-style: italic; margin: 0 0 1.5em; text-indent: 0; }
-nav ol { list-style: none; padding: 0; }
-nav li { margin: 0.4em 0; }
+nav ol, .contents ol { list-style: none; padding: 0; }
+nav li, .contents li { margin: 0.4em 0; }
+.contents h1 { text-align: center; font-size: 1.6em; margin: 2em 0 1em; }
 .center { text-align: center; text-indent: 0; margin: 1em 0; }
 img { max-width: 100%; height: auto; }`);
 
@@ -2734,7 +2742,22 @@ ${toXhtml(chapterBodyHtml(it.text), doc => {
   <ol>
 ${items.map(it => `    <li><a href="${it.file}">${it.title}</a></li>`).join('\n')}
   </ol>
-</nav>`));
+</nav>${kdp && items.length ? `
+<nav epub:type="landmarks" hidden="">
+  <ol>
+    <li><a epub:type="toc" href="contents.xhtml">Contents</a></li>
+    <li><a epub:type="bodymatter" href="${items[0].file}">Start</a></li>
+  </ol>
+</nav>` : ''}`));
+
+      if (kdp) {
+        zip.file("OEBPS/contents.xhtml", page("Contents", `<section class="contents" epub:type="toc">
+  <h1>Contents</h1>
+  <ol>
+${items.map(it => `    <li>${it.title}</li>`).join('\n')}
+  </ol>
+</section>`));
+      }
 
       zip.file("OEBPS/toc.ncx", `<?xml version="1.0" encoding="UTF-8"?>
 <ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
@@ -2764,18 +2787,18 @@ ${items.map((it, i) => `    <navPoint id="np${i + 1}" playOrder="${i + 1}"><navL
     <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
     <item id="css" href="style.css" media-type="text/css"/>
     <item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>
-${items.map(it => `    <item id="${it.id}" href="${it.file}" media-type="application/xhtml+xml"/>`).join('\n')}
+${kdp ? '    <item id="contents" href="contents.xhtml" media-type="application/xhtml+xml"/>\n' : ''}${items.map(it => `    <item id="${it.id}" href="${it.file}" media-type="application/xhtml+xml"/>`).join('\n')}
 ${imageManifest}
   </manifest>
   <spine toc="ncx">
     <itemref idref="title"/>
-    <itemref idref="nav"/>
+    <itemref idref="${kdp ? 'contents' : 'nav'}"/>
 ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
   </spine>
 </package>`);
 
       const blob = await zip.generateAsync({ type: "blob", mimeType: "application/epub+zip", compression: "DEFLATE" });
-      downloadBlob(blob, `${slugify(book.title)}.epub`);
+      downloadBlob(blob, `${slugify(book.title)}${kdp ? '-kdp' : ''}.epub`);
       if (missing.length) {
         alert(`The EPUB was created, but ${missing.length} image(s) couldn't be downloaded and were left out:\n\n${missing.join('\n')}`);
       }
