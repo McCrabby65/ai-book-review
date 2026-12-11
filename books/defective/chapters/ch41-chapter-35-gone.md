@@ -14,7 +14,7 @@ His ears flamed red. "Not yet."
 
 "Don't wait too long," I said. "There are a lot of muscular guys who've been hanging around the Guild watching her."
 
-*I could say** "trying to kill her,"* *but does he really need to know that? Probably not.*
+*I could say "trying to kill her," but does he really need to know that? Probably not.*
 
 Vagid looked up, alarmed. "Really?"
 
@@ -68,7 +68,7 @@ Prue and I looked at each other. "I heard about the harvest festival," I said. "
 
 *I hope.*
 
-I leaned close to her and gave her a quick kiss. Then she grabbed my collar and kissed me longer. *Apparently, my kiss isn't** up to snuff.*
+I leaned close to her and gave her a quick kiss. Then she grabbed my collar and kissed me longer. *Apparently, my kiss isn't up to snuff.*
 
 "Oh, look," said Mara to Vagid. "Isn't that sweet."
 
@@ -102,7 +102,7 @@ I thought back to the night before. Prue pulling me in. "Try not to die again." 
 
 *A lot has happened. I told Prue that I love her.*
 
-*I know. I was there**. You have been busy, I see.*
+*I know. I was there. You have been busy, I see.*
 
 *Just another day in paradise,* I said with a chuckle.
 

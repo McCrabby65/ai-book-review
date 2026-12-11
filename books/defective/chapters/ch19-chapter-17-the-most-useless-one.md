@@ -244,7 +244,7 @@ Vagid approached the cellar entrance and looked down. "Orrin, do you see any tra
 
 "Orrin, check it out," said Vagid.
 
-Orrin took a step toward the cellar entrance, but I said, "I'll go," and stepped down onto the first step. I saw Vagid's expression cloud over at me volunteering without asking, but I was the most useless person on the team. *Defective, *Bored Dude would have said*. *I didn't want my friends getting hurt if I could help it.
+Orrin took a step toward the cellar entrance, but I said, "I'll go," and stepped down onto the first step. I saw Vagid's expression cloud over at me volunteering without asking, but I was the most useless person on the team. *Defective, Bored Dude would have said*. I didn't want my friends getting hurt if I could help it.
 
 The steps creaked loudly when I put my weight on the first one. Then I heard something, almost like breathing, but not healthy breathing. More like a wet wheeze.
 

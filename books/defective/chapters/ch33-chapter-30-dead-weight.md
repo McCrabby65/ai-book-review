@@ -66,7 +66,7 @@ Orrin started to turn, then a hand appeared from behind him and covered his mout
 
 Orrin fell into the room, a nasty bloodstain on the back of his armor. My stomach dropped. There was a person in all black behind him.
 
-*They look like a ninja. Head to toe black. Only their eyes showing. *Okay, Ninja Dude.**
+*They look like a ninja. Head to toe black. Only their eyes showing. Okay, Ninja Dude.*
 
 I watched Ninja Dude look at Vagid, then at me. *He hasn't figured out which of us is important.*
 

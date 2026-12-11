@@ -72,9 +72,9 @@ On the way, I kept my hand over my pocket.
 
 *Tired Guy?*
 
-*Hello, Evan, *said a tired voice.
+*Hello, Evan,* said a tired voice.
 
-*The Fancy Guard from my summoning ritual came to the Guild and read all of the notes I had collected.* *He read my record**, and he left it. Why would he leave it?*
+*The Fancy Guard from my summoning ritual came to the Guild and read all of the notes I had collected. He read my record, and he left it. Why would he leave it?*
 
 *Perhaps he did not want to be found carrying it*.
 

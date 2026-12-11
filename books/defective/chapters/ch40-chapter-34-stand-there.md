@@ -84,7 +84,7 @@ I took out the few rays I had and tossed them toward the man. He didn't even try
 
 Prue hadn't moved. "Evan, you need to move."
 
-"Prue, run. I'll hold him off," I said, and put up my fists. The man just kept walking toward us. *Apparently, I'm not** a threat. Rude, but accurate.*
+"Prue, run. I'll hold him off," I said, and put up my fists. The man just kept walking toward us. *Apparently, I'm not a threat. Rude, but accurate.*
 
 I looked around for any kind of weapon and saw an old chair. So I grabbed it and held it in front of me, like a lion tamer.
 
@@ -164,7 +164,7 @@ Prue walked up to me, took my face in her hands, and kissed me.
 
 Prue and Mara led the way to one of the many landings under a bridge. We set the body down by the edge of the landing, then just tipped it into the river.
 
-*Someone once** tipped me into a river like that.*
+*Someone once tipped me into a river like that.*
 
 Sitting there on the landing, I looked at the two beautiful women with me. "What are you two?"
 

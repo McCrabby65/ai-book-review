@@ -10,7 +10,7 @@ We got to the edge of the survivor camp and the rest of us turned to Vagid. He s
 
 "I'm going to coordinate with the people searching," said Vagid. "Evan, you look for survivors."
 
-I nodded, then looked around. *This is where the water hit, but it pushes** everything downstream. That's where I need to look. *I started in that direction.
+I nodded, then looked around. *This is where the water hit, but it pushes everything downstream. That's where I need to look.* I started in that direction.
 
 As I walked, I could hear Vagid giving orders to others who had approached him to help.
 
@@ -18,7 +18,7 @@ It kept echoing through my mind. *This is my fault.*
 
 *Of course I'm the one looking for survivors. I'm the reason there are survivors to look for.*
 
-I kept walking downstream. Mara had warned me. The files list next of kin. And I thought they would be *s**afer there than here.*
+I kept walking downstream. Mara had warned me. The files list next of kin. *And I thought they would be safer there than here.*
 
 *I keep causing so much death and destruction. Have I done any good?*
 
@@ -30,7 +30,7 @@ I saw a man's body impaled on a branch. He was past helping. I kept looking. *Pl
 
 I held Katia in my lap, crying. Then, as if Tired Guy had heard me, she shivered.
 
-*H**ypothermia!*
+*Hypothermia!*
 
 What was it they said in the kayaking class? *College. A lot of useless information.* Get out of the water. Get dry. Get out of any wind. Get in something dry. Warm slowly and keep dry. Don't rub their extremities.
 

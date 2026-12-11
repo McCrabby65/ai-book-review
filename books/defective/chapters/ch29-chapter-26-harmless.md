@@ -8,7 +8,7 @@ We all held our breath, waiting to hear what was stolen.
 
 Then a woman at a table farther away said, "Yeah, they stole the Chancellor's cheese. And they got his ham too."
 
-*I've never been so glad someone else was blamed for cheese**.*
+*I've never been so glad someone else was blamed for cheese.*
 
 Vagid had stopped eating until he heard that it was the cheese. Then he started chewing again. Orrin had started to take a drink of water. When she said "cheese," he started coughing and choking on it.
 

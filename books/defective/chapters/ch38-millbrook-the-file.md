@@ -2,7 +2,7 @@
 
 General Garrick Ashford sat at a café table across the street from the Millbrook Guild, sipping tea. He watched two soldiers he had sent walk into the Guild. The soldiers joined the line of a young, perky-looking woman. When they reached the front of the line, Garrick could see them ask the woman something, then she turned, picked up a stack of papers that was already waiting, and handed it over. The smile never left her face. The woman waved to the soldiers as they left.
 
-*Nobody that cheerful is** that slow.*
+*Nobody that cheerful is that slow.*
 
 The soldiers left the Guild and walked past the café where Garrick sat. One of them passed close enough to brush his chair and didn't look twice. Garrick had commanded the man for three years.
 

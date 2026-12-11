@@ -2,7 +2,7 @@
 
 After we were done planning, Orrin took Vagid and me to see the entrance from a safe distance. It looked like a crude mine entrance. There was an encampment of guards and mages to one side of the entrance.
 
-*This is** where they dragged my body out and threw it away. Like trash.*
+*This is where they dragged my body out and threw it away. Like trash.*
 
 I sat down and leaned against a tree facing away from the entrance. I closed my eyes and took several deep breaths. I remembered what Tired Guy had said. *The past is set in stone. The future is like a river.*
 
@@ -206,7 +206,7 @@ Everyone turned in for the night, and I stretched, then sat on the log by the fi
 
 *Is there any way to send both of us?* I asked.
 
-*Not both. The wall **is too fragile for two.*
+*Not both. The wall is too fragile for two.*
 
 *I love her,* I said. *I don't want to lose that.*
 

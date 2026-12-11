@@ -42,17 +42,17 @@ A pause. *For what?*
 
 *All those people came to you because of me. He flooded that town to get to me.*
 
-*Did you call the water**?*
+*Did you call the water?*
 
 *No, but—*
 
-*Did you choose where they built Garnerby?** **Did you summon the man who did?* Another pause, longer. *You did not do this, Evan.*
+*Did you choose where they built Garnerby? Did you summon the man who did?* Another pause, longer. *You did not do this, Evan.*
 
 *It feels like I did.*
 
 *I know.* The voice softened. *It's what makes you worth talking to.* Then, quieter: *Remember that he did not choose to be here either. They rarely choose what they are made to do.*
 
-*I will. And please give** Amaranth my condolences.*
+*I will. And please give Amaranth my condolences.*
 
 A pause. *I will.*
 
