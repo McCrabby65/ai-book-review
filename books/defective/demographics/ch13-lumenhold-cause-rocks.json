@@ -2,7 +2,7 @@
   "target_age_group": "Adult (18+)",
   "reading_level": "Grade 8-9 Level",
   "content_rating": "Moderate",
-  "rationale": "The prose uses mostly plain, accessible vocabulary and short, clipped sentences, but the matter-of-fact discussion of mass human sacrifice, buying slaves (including children), and a morally compromised protagonist's complicity, delivered with dry satire and political subtext, suits an adult audience, though nothing is depicted graphically.",
+  "rationale": "The prose uses mostly plain, accessible vocabulary and short sentences, but the themes of mass human sacrifice, slave trading (including children), corrupt political power, and a morally complicit protagonist are mature and politically nuanced, though the violence is discussed or implied rather than shown graphically.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
