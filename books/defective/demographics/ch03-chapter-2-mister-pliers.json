@@ -1,8 +1,8 @@
 {
-  "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 6-8 Level",
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 6-7 Level",
   "content_rating": "Moderate",
-  "rationale": "The prose uses simple, accessible vocabulary and quippy, humorous first-person narration with familiar isekai/litRPG tropes, but the scene includes graphic torture (fingers broken with pliers) and mild profanity, which raises the intensity beyond middle grade and suits teen-to-adult readers.",
+  "rationale": "The vocabulary and sentence structure are simple and conversational, with a snarky first-person voice and isekai genre-parody humor, but the scene depicts graphic torture (fingers broken with pliers), mild profanity, and a darkly comedic tone that suit mature readers more than younger audiences.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
