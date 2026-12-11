@@ -94,7 +94,7 @@ There went my middle finger. No more flipping off bad drivers with that hand.
 
 There went my ability to point at things.
 
-*I started the day with ten working fingers. I'm** down to six. My typing speed is really going to suffer.*
+*I started the day with ten working fingers. I'm down to six. My typing speed is really going to suffer.*
 
 I don't remember passing out, but I remember the ice-cold water waking me up.
 
