@@ -36,9 +36,9 @@ Ball Guy turned to Bored Dude. "He doesn't have any abilities. None. The summoni
 
 Ball Guy showed the crystal ball to Bored Dude.
 
-"Do you have any idea what this summoning *cost*?" Bored Dude snapped at no one in particular. "Four hundred units. Nine months of preparation. For *this. *This is unacceptable. Find out what he knows! He must have done something to cause this fiasco!"
+"Do you have any idea what this summoning *cost*?" Bored Dude snapped at no one in particular. "Four hundred units. Nine months of preparation. For this. This is unacceptable. Find out what he knows! He must have done something to cause this fiasco!"
 
-*Bored Dude isn't so bored anymore. And u**nits of what?* I'd find out later. I wished I hadn't.
+*Bored Dude isn't so bored anymore. And units of what?* I'd find out later. I wished I hadn't.
 
 "We will return to Lumenhold." Bored Dude turned to Mister Pliers, a heavy gold seal ring flashing on the hand he pointed with. "You remain here and find out why the ritual failed!"
 
