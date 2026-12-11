@@ -247,6 +247,9 @@
           <button onclick="exportBook('pdf')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
             📄 PDF <span class="text-slate-400">— opens print, choose "Save as PDF"</span>
           </button>
+          <button onclick="exportBook('pdf-kdp')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
+            📕 PDF for KDP <span class="text-slate-400">— 10pt text, 0.75 in margins, plain contents</span>
+          </button>
           <button onclick="exportBook('md')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
             📝 Markdown <span class="text-slate-400">— single .md file</span>
           </button>
@@ -2604,7 +2607,7 @@ ${manuscript}`;
         } else if (format === 'md') {
           exportMarkdown(book, chapters);
         } else {
-          await exportPdf(book, chapters);
+          await exportPdf(book, chapters, { kdp: format === 'pdf-kdp' });
         }
       } catch (err) {
         console.error(err);
@@ -2806,16 +2809,19 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
 
     // PDF uses the browser's own print engine (real, selectable text and proper page breaks).
     // The print dialog opens with the formatted book; choose "Save as PDF" as the destination.
-    async function exportPdf(book, chapters) {
+    // options.kdp: Amazon KDP paperback version - 10pt body text, 0.75 in margins on every
+    // side, and a plain-text contents page (no hyperlinks).
+    async function exportPdf(book, chapters, options = {}) {
+      const kdp = !!options.kdp;
       const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      const toc = chapters.map((c, i) => `<li><a href="#ch${i + 1}">${esc(c.chap.title)}</a></li>`).join('');
+      const toc = chapters.map((c, i) => kdp ? `<li>${esc(c.chap.title)}</li>` : `<li><a href="#ch${i + 1}">${esc(c.chap.title)}</a></li>`).join('');
       const body = chapters.map((c, i) => `<section class="chapter" id="ch${i + 1}"><h1 class="chapter-title">${esc(c.chap.title)}</h1>${absolutizeRepoImages(chapterBodyHtml(c.text))}</section>`).join('');
       const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>${esc(book.title)}</title>
 <style>
-  @page { size: 6in 9in; margin: 0.8in 0.75in 0.9in; @bottom-center { content: counter(page); font: 10pt Georgia, serif; color: #444; } }
+  @page { size: 6in 9in; margin: ${kdp ? '0.75in' : '0.8in 0.75in 0.9in'}; @bottom-center { content: counter(page); font: 10pt Georgia, serif; color: #444; } }
   @page :first { @bottom-center { content: none; } }
   html, body { margin: 0; padding: 0; background: #fff; color: #111; }
-  body { font-family: Georgia, "Times New Roman", serif; font-size: 11pt; line-height: 1.45; }
+  body { font-family: Georgia, "Times New Roman", serif; font-size: ${kdp ? '10pt' : '11pt'}; line-height: 1.45; }
   .title-page { height: 7in; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page; }
   .title-page h1 { font-size: 26pt; margin: 0 0 0.3in; }
   .title-page .author { font-size: 14pt; }
