@@ -204,7 +204,7 @@ I got up to move to the next goblin, but I couldn't get my hands to stop shaking
 
 "If it helps, they kill and eat the farmers around here," said Vagid. "For a goblin horde to get this big, they've killed dozens of people."
 
-It did. A little. *Mister Pliers probably had a reason too. *I shoved that thought somewhere deep and got up.
+It did. A little. *Mister Pliers probably had a reason too.* I shoved that thought somewhere deep and got up.
 
 Two hours later, we finished the count.
 
