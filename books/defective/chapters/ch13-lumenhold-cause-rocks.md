@@ -44,7 +44,7 @@ After a few minutes, a side door opened, and Silas walked in. He was thin to the
 
 "Thirteen was disappointing."
 
-*After Twelve, anything would be, *Garrick thought, and did not say.
+*After Twelve, anything would be,* Garrick thought, and did not say.
 
 Garrick remembered a young man on the stone table, shouting the name of a kingdom that didn't exist. He had walked out when the knife came out.
 
