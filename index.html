@@ -231,7 +231,7 @@
         <svg id="repoLinkFallbackIcon" class="hidden" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
       </a>
 
-      <!-- Export Book (EPUB / PDF) -->
+      <!-- Export Book (EPUB / PDF / Markdown / Word) -->
       <!-- Shown only in Author Mode with a GitHub token that has write access to the repo -->
       <div class="relative hidden" id="exportMenuWrap">
         <button id="exportBtn" onclick="toggleExportMenu(event)" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 hover:text-white text-xs px-3 py-1.5 rounded-lg font-medium transition-colors" title="Download the whole book">
@@ -252,6 +252,9 @@
           </button>
           <button onclick="exportBook('md')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
             📝 Markdown <span class="text-slate-400">— single .md file</span>
+          </button>
+          <button onclick="exportBook('docx')" class="w-full text-left px-3 py-2 hover:bg-slate-800 text-slate-200 border-t border-slate-800">
+            📃 Word (DOCX) <span class="text-slate-400">— 10pt text, plain contents</span>
           </button>
         </div>
       </div>
@@ -2601,11 +2604,13 @@ ${manuscript}`;
       try {
         label.innerText = "Loading chapters...";
         const chapters = await loadBookChapters(book, (n, t) => { label.innerText = `Loading ${n}/${t}...`; });
-        label.innerText = format.startsWith('epub') ? "Building EPUB..." : format === 'md' ? "Building Markdown..." : "Preparing PDF...";
+        label.innerText = format.startsWith('epub') ? "Building EPUB..." : format === 'md' ? "Building Markdown..." : format === 'docx' ? "Building Word file..." : "Preparing PDF...";
         if (format === 'epub' || format === 'epub-kdp') {
           await exportEpub(book, chapters, { kdp: format === 'epub-kdp' });
         } else if (format === 'md') {
           exportMarkdown(book, chapters);
+        } else if (format === 'docx') {
+          await exportDocx(book, chapters);
         } else {
           await exportPdf(book, chapters, { kdp: format === 'pdf-kdp' });
         }
@@ -2804,6 +2809,170 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
       downloadBlob(blob, `${slugify(book.title)}${kdp ? '-kdp' : ''}.epub`);
       if (missing.length) {
         alert(`The EPUB was created, but ${missing.length} image(s) couldn't be downloaded and were left out:\n\n${missing.join('\n')}`);
+      }
+    }
+
+    // Word (.docx) export: 6 x 9 in pages, 0.75 in margins, Georgia 10pt body text,
+    // a plain-text contents page (no hyperlinks) and page numbers in the footer.
+    async function exportDocx(book, chapters) {
+      await loadScript("https://cdn.jsdelivr.net/npm/docx@9.8.1/dist/index.iife.js");
+      const D = window.docx;
+      const label = document.getElementById('exportBtnLabel');
+      const BODY = 20; // half-points: 10pt
+      const clean = s => String(s ?? '').replace(/\s+/g, ' ');
+
+      // Repo illustrations -> PNG/JPEG data Word can embed, sized to fit the text area.
+      const imageCache = new Map();
+      const missing = [];
+      async function imageRun(src) {
+        const path = String(src || '').replace(/^\.\//, '');
+        if (!isRepoImage(path)) return null;
+        if (!imageCache.has(path)) {
+          imageCache.set(path, (async () => {
+            const original = await fetchRepoImage(path);
+            let { blob, type } = await shrinkForEbook(original, path);
+            const url = URL.createObjectURL(blob);
+            try {
+              const img = await new Promise((resolve, reject) => { const i = new Image(); i.onload = () => resolve(i); i.onerror = reject; i.src = url; });
+              let w = img.naturalWidth || 600, h = img.naturalHeight || 400;
+              if (!['image/png', 'image/jpeg', 'image/gif'].includes(type)) {
+                const canvas = document.createElement('canvas');
+                canvas.width = w; canvas.height = h;
+                const ctx = canvas.getContext('2d');
+                ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h); ctx.drawImage(img, 0, 0, w, h);
+                blob = await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.85));
+                type = 'image/jpeg';
+              }
+              const scale = Math.min(1, 408 / w, 504 / h); // 4.25 x 5.25 in at 96 px per inch
+              return { data: await blob.arrayBuffer(), type: { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif' }[type], width: Math.round(w * scale), height: Math.round(h * scale) };
+            } finally { URL.revokeObjectURL(url); }
+          })().catch(() => { missing.push(path); return null; }));
+        }
+        const info = await imageCache.get(path);
+        return info ? new D.ImageRun({ type: info.type, data: info.data, transformation: { width: info.width, height: info.height } }) : null;
+      }
+
+      // Inline HTML -> text runs (links become plain text).
+      async function runs(node, fmt = {}) {
+        const out = [];
+        for (const child of node.childNodes) {
+          if (child.nodeType === 3) {
+            const text = clean(child.textContent);
+            if (text) out.push(new D.TextRun({ text, size: BODY, ...fmt }));
+            continue;
+          }
+          if (child.nodeType !== 1) continue;
+          const tag = child.tagName.toLowerCase();
+          if (tag === 'br') { out.push(new D.TextRun({ break: 1, size: BODY })); continue; }
+          if (tag === 'img') { const r = await imageRun(child.getAttribute('src')); if (r) out.push(r); continue; }
+          const f = { ...fmt };
+          if (tag === 'strong' || tag === 'b') f.bold = true;
+          if (tag === 'em' || tag === 'i' || tag === 'cite') f.italics = true;
+          if (tag === 'u') f.underline = {};
+          if (tag === 's' || tag === 'del' || tag === 'strike') f.strike = true;
+          if (tag === 'code') f.font = 'Courier New';
+          if (tag === 'sup') f.superScript = true;
+          if (tag === 'sub') f.subScript = true;
+          out.push(...await runs(child, f));
+        }
+        return out;
+      }
+
+      // Block HTML -> Word paragraphs.
+      async function blocks(container, ctx) {
+        const out = [];
+        for (const el of container.childNodes) {
+          if (el.nodeType === 3) {
+            if (clean(el.textContent).trim()) out.push(new D.Paragraph({ children: [new D.TextRun({ text: clean(el.textContent).trim(), size: BODY })], alignment: D.AlignmentType.JUSTIFIED }));
+            continue;
+          }
+          if (el.nodeType !== 1) continue;
+          const tag = el.tagName.toLowerCase();
+          if (tag === 'p' || tag === 'div') {
+            if (tag === 'div' && el.querySelector('p, h1, h2, h3, h4, h5, h6, ul, ol, blockquote, hr')) { out.push(...await blocks(el, ctx)); continue; }
+            const children = await runs(el, ctx.italic ? { italics: true } : {});
+            if (!children.length) continue;
+            const onlyImage = !el.textContent.trim() && el.querySelector('img');
+            const center = onlyImage || /\bcenter\b/.test(el.className) || (el.getAttribute('align') || '').toLowerCase() === 'center';
+            out.push(new D.Paragraph({
+              children,
+              alignment: center ? D.AlignmentType.CENTER : D.AlignmentType.JUSTIFIED,
+              indent: { firstLine: center || ctx.noIndent ? 0 : 360, ...(ctx.quote ? { left: 720, right: 720 } : {}) },
+              spacing: onlyImage ? { before: 200, after: 200, line: 240, lineRule: D.LineRuleType.AUTO } : undefined,
+              keepLines: !!onlyImage
+            }));
+            ctx.noIndent = !!onlyImage;
+          } else if (/^h[1-6]$/.test(tag)) {
+            out.push(new D.Paragraph({ children: await runs(el, { bold: true }), alignment: D.AlignmentType.CENTER, keepNext: true, spacing: { before: 240, after: 120 } }));
+            ctx.noIndent = true;
+          } else if (tag === 'hr') {
+            out.push(new D.Paragraph({ children: [new D.TextRun({ text: '* * *', size: BODY })], alignment: D.AlignmentType.CENTER, spacing: { before: 240, after: 240 } }));
+            ctx.noIndent = true;
+          } else if (tag === 'blockquote') {
+            out.push(...await blocks(el, { ...ctx, quote: true, italic: true, noIndent: true }));
+            ctx.noIndent = true;
+          } else if (tag === 'ul' || tag === 'ol') {
+            let n = 1;
+            for (const li of el.children) {
+              const prefix = tag === 'ol' ? `${n++}. ` : '• ';
+              out.push(new D.Paragraph({ children: [new D.TextRun({ text: prefix, size: BODY }), ...await runs(li)], indent: { left: 360, hanging: 240 } }));
+            }
+            ctx.noIndent = true;
+          } else if (tag === 'img') {
+            const r = await imageRun(el.getAttribute('src'));
+            if (r) out.push(new D.Paragraph({ children: [r], alignment: D.AlignmentType.CENTER, spacing: { before: 200, after: 200, line: 240, lineRule: D.LineRuleType.AUTO } }));
+          } else {
+            out.push(...await blocks(el, ctx));
+          }
+        }
+        return out;
+      }
+
+      const centered = (text, opts = {}) => new D.Paragraph({ alignment: D.AlignmentType.CENTER, ...opts, children: [new D.TextRun({ text, size: BODY, ...(opts.run || {}) })] });
+      const content = [];
+      // Title page
+      content.push(centered(book.title, { spacing: { before: 2880, after: 240 }, run: { size: 52, bold: true } }));
+      if (book.tagline) content.push(centered(book.tagline, { spacing: { after: 360 }, run: { size: 28, italics: true } }));
+      if (book.author) content.push(centered(book.author, { run: { size: 28 } }));
+      // Contents (plain text, no hyperlinks)
+      content.push(centered('Contents', { pageBreakBefore: true, spacing: { before: 720, after: 360 }, run: { size: 32, bold: true } }));
+      chapters.forEach(c => content.push(centered(c.chap.title, { spacing: { after: 100 } })));
+      // Chapters
+      for (let i = 0; i < chapters.length; i++) {
+        if (label) label.innerText = `Building ${i + 1}/${chapters.length}...`;
+        const c = chapters[i];
+        content.push(new D.Paragraph({ heading: D.HeadingLevel.HEADING_1, pageBreakBefore: true, alignment: D.AlignmentType.CENTER, children: [new D.TextRun(c.chap.title)] }));
+        const doc = new DOMParser().parseFromString(chapterBodyHtml(c.text), 'text/html');
+        content.push(...await blocks(doc.body, { noIndent: true }));
+      }
+
+      const inch = D.convertInchesToTwip;
+      const pageNumber = new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT], size: BODY })] });
+      const wordDoc = new D.Document({
+        creator: book.author || '',
+        title: book.title,
+        description: book.blurb || '',
+        styles: {
+          default: { document: { run: { font: 'Georgia', size: BODY }, paragraph: { spacing: { line: 276, lineRule: D.LineRuleType.AUTO } } } },
+          paragraphStyles: [{
+            id: 'Heading1', name: 'Heading 1', basedOn: 'Normal', next: 'Normal', quickFormat: true,
+            run: { font: 'Georgia', size: 36, bold: true, color: '000000' },
+            paragraph: { alignment: D.AlignmentType.CENTER, spacing: { before: 1440, after: 480 }, keepNext: true }
+          }]
+        },
+        sections: [{
+          properties: {
+            titlePage: true, // no page number on the title page
+            page: { size: { width: inch(6), height: inch(9) }, margin: { top: inch(0.75), bottom: inch(0.75), left: inch(0.75), right: inch(0.75), footer: inch(0.3), header: inch(0.3) } }
+          },
+          footers: { default: new D.Footer({ children: [pageNumber] }), first: new D.Footer({ children: [new D.Paragraph('')] }) },
+          children: content
+        }]
+      });
+      const blob = await D.Packer.toBlob(wordDoc);
+      downloadBlob(blob, `${slugify(book.title)}.docx`);
+      if (missing.length) {
+        alert(`The Word file was created, but ${missing.length} image(s) couldn't be downloaded and were left out:\n\n${missing.join('\n')}`);
       }
     }
 
