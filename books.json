@@ -1,7 +1,8 @@
 {
   "books": [
     {
-      "id": "nobody-trusts-a-brass-clipboard",
+      "id": "e1a67d3",
+      "folder": "nobody-trusts-a-brass-clipboard",
       "title": "Nobody trusts a brass clipboard",
       "author": "McSloth",
       "genre": "Fantasy / Isekai",
@@ -180,7 +181,8 @@
       ]
     },
     {
-      "id": "reincarnated-as-expendable-the-misadventures-of-fred-mai-captain",
+      "id": "f1292d3",
+      "folder": "reincarnated-as-expendable-the-misadventures-of-fred-mai-captain",
       "title": "Reincarnated as Expendable: The Misadventures of Fred Mai-Captain",
       "author": "McSloth",
       "genre": "Fantasy",
@@ -254,7 +256,8 @@
       ]
     },
     {
-      "id": "defective",
+      "id": "60d4747",
+      "folder": "defective",
       "title": "Defective",
       "tagline": "No Ability Detected",
       "author": "P. D. McSwain",

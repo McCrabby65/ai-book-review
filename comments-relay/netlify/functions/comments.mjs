@@ -2,7 +2,7 @@
  * AI Critic Forge — reader comments relay (Netlify Function)
  *
  * Readers post a comment to this function; it appends the comment to
- *   books/<bookId>/reader-comments.json
+ *   books/<book folder>/reader-comments.json
  * in your GitHub repo. Your GitHub token stays in Netlify as a secret and is never
  * sent to the browser. This function only ever writes reader-comments.json files.
  *
@@ -73,7 +73,9 @@ export async function handle(request, env) {
   };
 
   // Append and commit; retry if someone else changed the file at the same moment.
-  const path = `books/${bookId}/reader-comments.json`;
+  // Older books keep their original folder name in books.json ("folder"); newer ones use their ID.
+  const folder = ID_RE.test(String(book.folder || '')) ? book.folder : bookId;
+  const path = `books/${folder}/reader-comments.json`;
   for (let attempt = 0; attempt < 4; attempt++) {
     const current = await gh.readJson(path).catch(() => ({ data: null, sha: null }));
     const data = current.data && Array.isArray(current.data.comments) ? current.data : { comments: [] };

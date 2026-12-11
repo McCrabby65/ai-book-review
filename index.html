@@ -1293,7 +1293,7 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       if (!bookId || !state.settings.ghOwner || !state.settings.ghRepo) return;
       let comments = [];
       try {
-        const raw = await fetchGitHubRaw(`books/${bookId}/reader-comments.json`);
+        const raw = await fetchGitHubRaw(`${bookDir(bookId)}/reader-comments.json`);
         const data = raw ? JSON.parse(raw) : null;
         comments = data && Array.isArray(data.comments) ? data.comments : [];
       } catch (e) { comments = []; }
@@ -1447,7 +1447,7 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       if (action === 'delete' && !confirm('Delete this comment? This removes it from reader-comments.json.')) return;
       statusEl.innerText = 'Saving…';
       // Work on the latest copy so comments posted in the meantime aren't lost.
-      const path = `books/${bookId}/reader-comments.json`;
+      const path = `${bookDir(bookId)}/reader-comments.json`;
       let data;
       try {
         const raw = await fetchGitHubRaw(path);
@@ -1724,7 +1724,8 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       if (state.booksData.books.length > 0) {
         // Reopen the book (and chapter) this browser was last reading, if it still exists.
         const last = recallPlace();
-        const lastBook = last && state.booksData.books.find(b => b.id === last.bookId);
+        // Old links (?book=<old-id>) still work: an old ID is now the book's folder name.
+        const lastBook = last && (state.booksData.books.find(b => b.id === last.bookId) || state.booksData.books.find(b => b.folder === last.bookId));
         if (lastBook) {
           document.getElementById('bookSelect').value = lastBook.id;
           switchBook(lastBook.id, last.chapterId);
@@ -1753,7 +1754,7 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       let totalWords = 0;
 
       for (const chap of book.chapters) {
-        const path = `books/${book.id}/chapters/${chap.file}`;
+        const path = `${bookDir(book)}/chapters/${chap.file}`;
         const content = await fetchGitHubRaw(path);
         
         if (content) {
@@ -1786,6 +1787,21 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
     // --- REMEMBER WHERE YOU LEFT OFF ---
     // The page address carries the place (?book=<id>&chapter=<id>), so links and bookmarks reopen it;
     // this browser also remembers it for visits to the plain address.
+    // A book's repo folder. New books use their ID (books/<id>/); books created before IDs became
+    // title hashes keep their original folder name in a "folder" field in books.json.
+    function bookDir(bookOrId) {
+      const book = typeof bookOrId === 'object' && bookOrId ? bookOrId
+        : (state.booksData && state.booksData.books.find(b => b.id === bookOrId));
+      return `books/${(book && (book.folder || book.id)) || bookOrId}`;
+    }
+
+    // Book IDs are the first 7 characters of the SHA-256 hash (hex) of the book's title.
+    async function bookIdForTitle(title) {
+      const bytes = new TextEncoder().encode(String(title).trim());
+      const digest = await crypto.subtle.digest('SHA-256', bytes);
+      return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 7);
+    }
+
     const LAST_READ_KEY = 'storyforge_last_read';
     function rememberPlace() {
       if (!state.currentBookId) return;
@@ -1913,7 +1929,7 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       // Fetch chapter markdown content
       let content = "";
       if (state.settings.ghOwner && state.settings.ghRepo) {
-        const path = `books/${book.id}/chapters/${chap.file}`;
+        const path = `${bookDir(book)}/chapters/${chap.file}`;
         try {
           content = await fetchGitHubRaw(path);
         } catch (err) {
@@ -1957,7 +1973,7 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
 
       if (state.settings.ghOwner && state.settings.ghRepo) {
         try {
-          const path = `books/${state.currentBookId}/demographics/${targetChapId}.json`;
+          const path = `${bookDir(state.currentBookId)}/demographics/${targetChapId}.json`;
           const rawData = await fetchGitHubRaw(path);
           if (rawData && state.currentChapterId === targetChapId) {
             state.demographicData = JSON.parse(rawData);
@@ -2106,7 +2122,7 @@ ${chapterText.slice(0, 4000)}`;
         renderDemographicUI();
 
         if (state.settings.ghToken && state.settings.ghOwner && state.settings.ghRepo) {
-          const path = `books/${targetBookId}/demographics/${targetChapId}.json`;
+          const path = `${bookDir(targetBookId)}/demographics/${targetChapId}.json`;
           await commitGitHubFile(path, JSON.stringify(demoJson, null, 2), `Update demographic analysis for ${targetChapId}`);
         }
       } catch (err) {
@@ -2120,7 +2136,7 @@ ${chapterText.slice(0, 4000)}`;
     //   chapter    -> books/<bookId>/reviews/<chapterId>/<agentKey>.json
     function reviewPath(target, agentKey) {
       const folder = target.scope === 'book' ? '_whole-book' : target.chapterId;
-      return `books/${target.bookId}/reviews/${folder}/${agentKey}.json`;
+      return `${bookDir(target.bookId)}/reviews/${folder}/${agentKey}.json`;
     }
 
     // What the review panel is currently showing; used to ignore results that arrive late.
@@ -2299,7 +2315,7 @@ ${chapterText.slice(0, 4000)}`;
         if (chap.id === state.currentChapterId && state.mode === 'author' && book.id === state.currentBookId) {
           text = document.getElementById('chapterEditor').value;
         } else {
-          text = await fetchGitHubRaw(`books/${book.id}/chapters/${chap.file}`);
+          text = await fetchGitHubRaw(`${bookDir(book)}/chapters/${chap.file}`);
         }
         done++;
         if (onProgress) onProgress(done, book.chapters.length);
@@ -3188,7 +3204,7 @@ ${body}
 
       const book = state.booksData.books.find(b => b.id === state.currentBookId);
       const chap = book.chapters.find(c => c.id === state.currentChapterId);
-      const path = `books/${book.id}/chapters/${chap.file}`;
+      const path = `${bookDir(book)}/chapters/${chap.file}`;
 
       statusEl.innerText = "Committing to GitHub...";
       statusEl.className = "text-amber-400 text-xs animate-pulse";
@@ -3235,7 +3251,11 @@ ${body}
         return;
       }
 
-      const bookId = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      const bookId = await bookIdForTitle(title);
+      if (state.booksData.books.some(b => b.id === bookId)) {
+        alert(`A book with this title already exists (ID ${bookId}). Please choose a different title.`);
+        return;
+      }
       const firstChapTitle = document.getElementById('newBookFirstChapter').value.trim() || "Chapter 1";
       const firstChapSlug = firstChapTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'chapter-1';
       const firstChapId = `ch01-${firstChapSlug}`.replace(/^ch01-chapter-1-?/, 'ch01-').replace(/-$/, '') || 'ch01';
@@ -3262,7 +3282,7 @@ ${body}
       if (state.settings.ghToken && state.settings.ghOwner && state.settings.ghRepo) {
         // Book details (title, author, genre, blurb) live only in books.json — no per-book meta.json.
         const initialChapMarkdown = `## ${firstChapTitle}\n\n<br/>\n\nStart writing your new manuscript chapter here...\n`;
-        await commitGitHubFile(`books/${bookId}/chapters/${firstChapFile}`, initialChapMarkdown, `Create initial chapter for ${title}`);
+        await commitGitHubFile(`${bookDir(newBookObj)}/chapters/${firstChapFile}`, initialChapMarkdown, `Create initial chapter for ${title}`);
 
         await commitGitHubFile("books.json", JSON.stringify(state.booksData, null, 2), `Add '${title}' to books.json index`);
       }
@@ -3600,7 +3620,7 @@ ${listing}`;
       if (btn) { btn.disabled = true; btn.innerText = '🎨 Illustrating…'; }
       try {
         illustrationToast(`🎨 Illustrating <b>${esc(chap.title)}</b>: reading the chapter…`);
-        let markdown = await fetchGitHubRaw(`books/${book.id}/chapters/${chap.file}`);
+        let markdown = await fetchGitHubRaw(`${bookDir(book)}/chapters/${chap.file}`);
         if (markdown === null) throw new Error(`Couldn't load ${chap.file} from GitHub.`);
         markdown = markdown.replace(/\r\n/g, '\n');
         if (replaceExisting) markdown = removeAutoIllustrations(markdown);
@@ -3629,13 +3649,13 @@ ${listing}`;
 
         illustrationToast(`🎨 Illustrating <b>${esc(chap.title)}</b>: saving the image and updating the chapter…`);
         const ext = /jpe?g/.test(image.mimeType) ? 'jpg' : /webp/.test(image.mimeType) ? 'webp' : /gif/.test(image.mimeType) ? 'gif' : 'png';
-        const imgPath = `books/${book.id}/images/${chap.id}-${Date.now().toString(36)}.${ext}`;
+        const imgPath = `${bookDir(book)}/images/${chap.id}-${Date.now().toString(36)}.${ext}`;
         const savedImage = await commitGitHubFile(imgPath, image.base64, `Add illustration for '${chap.title}'`, true);
         if (!savedImage) throw new Error("Couldn't save the image to GitHub. Check your token in Settings (⚙).");
 
         const alt = (upload && upload.alt) ? upload.alt.slice(0, 200) : (scene || para.text).split(/(?<=[.!?])\s/)[0].slice(0, 180);
         const updated = insertIllustration(lines, para, imgPath, alt);
-        const savedChapter = await commitGitHubFile(`books/${book.id}/chapters/${chap.file}`, updated, `Insert illustration into '${chap.title}'`);
+        const savedChapter = await commitGitHubFile(`${bookDir(book)}/chapters/${chap.file}`, updated, `Insert illustration into '${chap.title}'`);
         if (!savedChapter) throw new Error(`The image was saved to ${imgPath}, but the chapter couldn't be updated. Check your token in Settings (⚙).`);
 
         // If that chapter is open and unchanged, show the new version right away.
