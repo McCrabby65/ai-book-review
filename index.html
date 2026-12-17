@@ -2895,6 +2895,8 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
       }
 
       // Block HTML -> Word paragraphs.
+      const quoteIndent = ctx => (ctx.quoteLevel || 0) * 720; // twips: 0.5 in per quote level
+
       async function blocks(container, ctx) {
         const out = [];
         for (const el of container.childNodes) {
@@ -2906,32 +2908,38 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
           const tag = el.tagName.toLowerCase();
           if (tag === 'p' || tag === 'div') {
             if (tag === 'div' && el.querySelector('p, h1, h2, h3, h4, h5, h6, ul, ol, blockquote, hr')) { out.push(...await blocks(el, ctx)); continue; }
-            const children = await runs(el, ctx.italic ? { italics: true } : {});
+            const children = await runs(el); // keeps the markdown's own bold/italic, also inside quotes
             if (!children.length) continue;
             const onlyImage = !el.textContent.trim() && el.querySelector('img');
             const center = onlyImage || /\bcenter\b/.test(el.className) || (el.getAttribute('align') || '').toLowerCase() === 'center';
+            const inQuote = quoteIndent(ctx);
             out.push(new D.Paragraph({
               children,
-              alignment: center ? D.AlignmentType.CENTER : D.AlignmentType.JUSTIFIED,
-              indent: { firstLine: center || ctx.noIndent ? 0 : 360, ...(ctx.quote ? { left: 720, right: 720 } : {}) },
-              spacing: onlyImage ? { before: 200, after: 200, line: 240, lineRule: D.LineRuleType.AUTO } : undefined,
+              alignment: center ? D.AlignmentType.CENTER : inQuote ? D.AlignmentType.LEFT : D.AlignmentType.JUSTIFIED,
+              indent: { firstLine: center || ctx.noIndent || inQuote ? 0 : 360, ...(inQuote ? { left: inQuote, right: inQuote } : {}) },
+              spacing: onlyImage ? { before: 200, after: 200, line: 240, lineRule: D.LineRuleType.AUTO } : inQuote ? { after: 120 } : undefined,
               keepLines: !!onlyImage
             }));
             ctx.noIndent = !!onlyImage;
           } else if (/^h[1-6]$/.test(tag)) {
-            out.push(new D.Paragraph({ children: await runs(el, { bold: true }), alignment: D.AlignmentType.CENTER, keepNext: true, spacing: { before: 240, after: 120 } }));
+            out.push(new D.Paragraph({ children: await runs(el, { bold: true }), alignment: D.AlignmentType.CENTER, keepNext: true, spacing: { before: 240, after: 120 }, indent: quoteIndent(ctx) ? { left: quoteIndent(ctx), right: quoteIndent(ctx) } : undefined }));
             ctx.noIndent = true;
           } else if (tag === 'hr') {
             out.push(new D.Paragraph({ children: [new D.TextRun({ text: '* * *', size: BODY })], alignment: D.AlignmentType.CENTER, spacing: { before: 240, after: 240 } }));
             ctx.noIndent = true;
           } else if (tag === 'blockquote') {
-            out.push(...await blocks(el, { ...ctx, quote: true, italic: true, noIndent: true }));
+            // Quoted sections: indented 0.5 in on both sides (more for a quote inside a quote),
+            // with a blank line before and after, keeping the markdown's own formatting.
+            const level = (ctx.quoteLevel || 0) + 1;
+            if (level === 1) out.push(new D.Paragraph({ children: [] }));
+            out.push(...await blocks(el, { ...ctx, quoteLevel: level, noIndent: true }));
+            if (level === 1) out.push(new D.Paragraph({ children: [] }));
             ctx.noIndent = true;
           } else if (tag === 'ul' || tag === 'ol') {
             let n = 1;
             for (const li of el.children) {
               const prefix = tag === 'ol' ? `${n++}. ` : '• ';
-              out.push(new D.Paragraph({ children: [new D.TextRun({ text: prefix, size: BODY }), ...await runs(li)], indent: { left: 360, hanging: 240 } }));
+              out.push(new D.Paragraph({ children: [new D.TextRun({ text: prefix, size: BODY }), ...await runs(li)], indent: { left: 360 + quoteIndent(ctx), hanging: 240 } }));
             }
             ctx.noIndent = true;
           } else if (tag === 'img') {
