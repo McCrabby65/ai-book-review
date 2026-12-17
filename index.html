@@ -2937,11 +2937,68 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
           } else if (tag === 'img') {
             const r = await imageRun(el.getAttribute('src'));
             if (r) out.push(new D.Paragraph({ children: [r], alignment: D.AlignmentType.CENTER, spacing: { before: 200, after: 200, line: 240, lineRule: D.LineRuleType.AUTO } }));
+          } else if (tag === 'table') {
+            const table = await wordTable(el);
+            if (table) {
+              out.push(new D.Paragraph({ children: [], spacing: { after: 60 } }));
+              out.push(table);
+              // A little space after the table, then the next paragraph starts flush left.
+              out.push(new D.Paragraph({ children: [], spacing: { after: 120 } }));
+            }
+            ctx.noIndent = true;
           } else {
             out.push(...await blocks(el, ctx));
           }
         }
         return out;
+      }
+
+      // Markdown table -> Word table: same rows and columns, a bold shaded header row that
+      // repeats on each page, the column alignment from the markdown (:--, :-:, --:), and
+      // columns sized to the text area.
+      async function wordTable(tableEl) {
+        const rows = [...tableEl.querySelectorAll('tr')].filter(tr => tr.closest('table') === tableEl);
+        if (!rows.length) return null;
+        const cellsOf = tr => [...tr.children].filter(c => /^t[hd]$/i.test(c.tagName));
+        const cols = Math.max(...rows.map(tr => cellsOf(tr).length));
+        if (!cols) return null;
+        const TEXT_WIDTH = 6480; // 4.5 in in twips (6 in page minus 0.75 in margins)
+        // Share the width by how much text each column holds (every column gets at least a fair minimum).
+        const weight = Array(cols).fill(0);
+        rows.forEach(tr => cellsOf(tr).forEach((c, i) => { weight[i] = Math.max(weight[i], Math.min(40, c.textContent.trim().length)); }));
+        const total = weight.reduce((a, w) => a + Math.max(w, 6), 0);
+        const widths = weight.map(w => Math.round(TEXT_WIDTH * Math.max(w, 6) / total));
+        const alignOf = c => {
+          const a = ((c.getAttribute('align') || c.style.textAlign || '') + '').toLowerCase();
+          return a === 'center' ? D.AlignmentType.CENTER : a === 'right' ? D.AlignmentType.RIGHT : D.AlignmentType.LEFT;
+        };
+        const border = { style: D.BorderStyle.SINGLE, size: 4, color: '808080' };
+        const wordRows = [];
+        for (const tr of rows) {
+          const isHeader = tr.closest('thead') !== null || cellsOf(tr).every(c => c.tagName.toLowerCase() === 'th');
+          const cells = cellsOf(tr);
+          const wordCells = [];
+          for (let i = 0; i < cols; i++) {
+            const c = cells[i];
+            const children = c ? await runs(c, isHeader ? { bold: true } : {}) : [];
+            wordCells.push(new D.TableCell({
+              width: { size: widths[i], type: D.WidthType.DXA },
+              shading: isHeader ? { type: D.ShadingType.CLEAR, color: 'auto', fill: 'E7E6E6' } : undefined,
+              margins: { top: 40, bottom: 40, left: 80, right: 80 },
+              verticalAlign: (D.VerticalAlignTable || D.VerticalAlign).CENTER,
+              children: [new D.Paragraph({ children, alignment: c ? alignOf(c) : D.AlignmentType.LEFT, spacing: { line: 240, lineRule: D.LineRuleType.AUTO } })]
+            }));
+          }
+          wordRows.push(new D.TableRow({ children: wordCells, tableHeader: isHeader, cantSplit: true }));
+        }
+        return new D.Table({
+          rows: wordRows,
+          width: { size: TEXT_WIDTH, type: D.WidthType.DXA },
+          columnWidths: widths,
+          layout: D.TableLayoutType.FIXED,
+          alignment: D.AlignmentType.CENTER,
+          borders: { top: border, bottom: border, left: border, right: border, insideHorizontal: border, insideVertical: border }
+        });
       }
 
       const centered = (text, opts = {}) => new D.Paragraph({ alignment: D.AlignmentType.CENTER, ...opts, children: [new D.TextRun({ text, size: BODY, ...(opts.run || {}) })] });
