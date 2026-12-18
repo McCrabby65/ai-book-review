@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses simple vocabulary, short declarative sentences, and dialogue-heavy exchanges about guild jobs, payments, and community generosity, while the only mature element is mild, comedic flirtation (Calidia's leer and Will's stammering) with no explicit or intense scenes, fitting a light, accessible portal-fantasy/LitRPG-style audience of older teens and up.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
