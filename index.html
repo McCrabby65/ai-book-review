@@ -1239,14 +1239,16 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
     // Reader view: demographic badges sit under the chapter title instead of in a full-width bar.
     const readerMetaEl = document.createElement('div');
     readerMetaEl.className = 'reader-meta';
-    // Chapter images use repo paths like "books/<book>/images/x.png". Point them at the repo's raw
+    // Chapter images ("../images/x.png", or older "books/<folder>/images/x.png"). Point them at the repo's raw
     // files so they display whether or not GitHub Pages publishes the books folder.
     function fixChapterImages(container) {
       if (!container || !state.settings.ghOwner || !state.settings.ghRepo) return;
       container.querySelectorAll('img').forEach(img => {
         const src = img.getAttribute('src') || '';
-        if (/^(\.\/)?books\//.test(src)) {
-          img.setAttribute('src', `https://raw.githubusercontent.com/${state.settings.ghOwner}/${state.settings.ghRepo}/main/${src.replace(/^\.\//, '')}`);
+        const book = state.booksData && state.booksData.books.find(b => b.id === state.currentBookId);
+        const path = /^https:\/\/raw\.githubusercontent\.com\//.test(src) ? '' : repoImagePath(src, book);
+        if (path) {
+          img.setAttribute('src', repoImageUrl(path));
           img.setAttribute('loading', 'lazy');
           img.style.maxWidth = '100%';
           img.style.height = 'auto';
@@ -2536,18 +2538,34 @@ ${manuscript}`;
 
     // HTML fragment -> well-formed XHTML fragment (required inside EPUB files).
     // --- EXPORT IMAGES ---
-    // Repo image paths ("books/<book>/images/x.png") -> public raw URL.
-    function repoImageUrl(src) {
-      return `https://raw.githubusercontent.com/${state.settings.ghOwner}/${state.settings.ghRepo}/main/${String(src).replace(/^\.\//, '')}`;
+    // Image paths in chapters. Chapters live in books/<folder>/chapters/ and images in
+    // books/<folder>/images/, so a chapter should link an image as "../images/x.png": that is
+    // correct both on GitHub (paths are relative to the .md file) and here. Older chapters use
+    // repo-root paths ("books/<folder>/images/x.png") and "/books/..." also works; both still load.
+    // Returns the image's path from the repo root, or '' for web/data images.
+    function repoImagePath(src, book) {
+      src = String(src || '').trim();
+      if (!src || /^([a-z][a-z0-9+.-]*:|\/\/|#)/i.test(src)) return '';
+      if (src.startsWith('/')) return decodeURI(src.slice(1));
+      const clean = src.replace(/^\.\//, '');
+      if (/^books\//.test(clean)) return decodeURI(clean);
+      if (!book) return '';
+      const base = `https://repo.invalid/${bookDir(book)}/chapters/`;
+      return decodeURI(new URL(clean, base).pathname.slice(1));
     }
-    function isRepoImage(src) {
-      return /^(\.\/)?books\//.test(String(src || ''));
+    // Repo image path -> public raw URL.
+    function repoImageUrl(path) {
+      return `https://raw.githubusercontent.com/${state.settings.ghOwner}/${state.settings.ghRepo}/main/${String(path).replace(/^\.?\//, '')}`;
+    }
+    function isRepoImage(src, book) {
+      return !!repoImagePath(src, book);
     }
     // Rewrite repo image paths in markdown/HTML text to full URLs (for Markdown and PDF exports).
-    function absolutizeRepoImages(text) {
+    function absolutizeRepoImages(text, book) {
+      const abs = src => { const p = repoImagePath(src, book); return p ? repoImageUrl(p) : src; };
       return String(text)
-        .replace(/(<img\b[^>]*\bsrc=["'])((?:\.\/)?books\/[^"']+)(["'])/gi, (m, a, src, b) => a + repoImageUrl(src) + b)
-        .replace(/(!\[[^\]]*\]\()((?:\.\/)?books\/[^)\s]+)/g, (m, a, src) => a + repoImageUrl(src));
+        .replace(/(<img\b[^>]*\bsrc=["'])([^"']+)(["'])/gi, (m, a, src, b) => a + abs(src) + b)
+        .replace(/(!\[[^\]]*\]\()([^)\s]+)/g, (m, a, src) => a + abs(src));
     }
     // Download an image from the repo as a Blob (uses the API with your token in Author mode).
     async function fetchRepoImage(path) {
@@ -2651,7 +2669,7 @@ ${manuscript}`;
         let text = c.text.replace(/\r\n/g, '\n').trim();
         const firstLine = text.split('\n').find(l => l.trim()) || '';
         if (!/^#{1,6}\s/.test(firstLine)) text = `## ${c.chap.title}\n\n<br/>\n\n${text}`;
-        out.push('', '---', '', absolutizeRepoImages(text)); // images point at the repo so they show anywhere
+        out.push('', '---', '', absolutizeRepoImages(text, book)); // images point at the repo so they show anywhere
       });
       const md = out.join('\n') + '\n';
       downloadBlob(new Blob([md], { type: 'text/markdown;charset=utf-8' }), `${slugify(book.title)}.md`);
@@ -2721,7 +2739,7 @@ img { max-width: 100%; height: auto; }`);
       const imageRefs = new Set();
       items.forEach(it => {
         const doc = new DOMParser().parseFromString(chapterBodyHtml(it.text), 'text/html');
-        doc.querySelectorAll('img').forEach(img => { const src = img.getAttribute('src'); if (isRepoImage(src)) imageRefs.add(src.replace(/^\.\//, '')); });
+        doc.querySelectorAll('img').forEach(img => { const path = repoImagePath(img.getAttribute('src'), book); if (path) imageRefs.add(path); });
       });
       const packed = new Map();   // repo path -> { href, type }
       const missing = [];
@@ -2750,7 +2768,7 @@ img { max-width: 100%; height: auto; }`);
 <h1 class="chapter-title">${it.title}</h1>
 ${toXhtml(chapterBodyHtml(it.text), doc => {
   doc.querySelectorAll('img').forEach(img => {
-    const src = (img.getAttribute('src') || '').replace(/^\.\//, '');
+    const src = repoImagePath(img.getAttribute('src'), book);
     if (packed.has(src)) { img.setAttribute('src', packed.get(src).href); return; }
     // Images that couldn't be packed (or live elsewhere on the web) are left out so the EPUB stays valid.
     const holder = img.closest('p') && img.closest('p').textContent.trim() === '' ? img.closest('p') : img;
@@ -2841,8 +2859,8 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
       const imageCache = new Map();
       const missing = [];
       async function imageRun(src) {
-        const path = String(src || '').replace(/^\.\//, '');
-        if (!isRepoImage(path)) return null;
+        const path = repoImagePath(src, book);
+        if (!path) return null;
         if (!imageCache.has(path)) {
           imageCache.set(path, (async () => {
             const original = await fetchRepoImage(path);
@@ -3065,7 +3083,7 @@ ${items.map(it => `    <itemref idref="${it.id}"/>`).join('\n')}
       const kdp = !!options.kdp;
       const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
       const toc = chapters.map((c, i) => kdp ? `<li>${esc(c.chap.title)}</li>` : `<li><a href="#ch${i + 1}">${esc(c.chap.title)}</a></li>`).join('');
-      const body = chapters.map((c, i) => `<section class="chapter" id="ch${i + 1}"><h1 class="chapter-title">${esc(c.chap.title)}</h1>${absolutizeRepoImages(chapterBodyHtml(c.text))}</section>`).join('');
+      const body = chapters.map((c, i) => `<section class="chapter" id="ch${i + 1}"><h1 class="chapter-title">${esc(c.chap.title)}</h1>${absolutizeRepoImages(chapterBodyHtml(c.text), book)}</section>`).join('');
       const html = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>${esc(book.title)}</title>
 <style>
   @page { size: 6in 9in; margin: ${kdp ? '0.75in' : '0.8in 0.75in 0.9in'}; @bottom-center { content: counter(page); font: 10pt Georgia, serif; color: #444; } }
@@ -3719,7 +3737,8 @@ ${listing}`;
         if (!savedImage) throw new Error("Couldn't save the image to GitHub. Check your token in Settings (⚙).");
 
         const alt = (upload && upload.alt) ? upload.alt.slice(0, 200) : (scene || para.text).split(/(?<=[.!?])\s/)[0].slice(0, 180);
-        const updated = insertIllustration(lines, para, imgPath, alt);
+        // Link it relative to the chapter file so it shows both here and on GitHub.
+        const updated = insertIllustration(lines, para, `../images/${imgPath.split('/').pop()}`, alt);
         const savedChapter = await commitGitHubFile(`${bookDir(book)}/chapters/${chap.file}`, updated, `Insert illustration into '${chap.title}'`);
         if (!savedChapter) throw new Error(`The image was saved to ${imgPath}, but the chapter couldn't be updated. Check your token in Settings (⚙).`);
 
