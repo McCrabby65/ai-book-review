@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses simple, accessible vocabulary and short, direct sentences in a light, humorous LitRPG style with game-like Appraisal item boxes, and it contains only mild flirtation, no violence, and low thematic complexity, which suits teen and crossover adult readers of casual portal-fantasy.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
