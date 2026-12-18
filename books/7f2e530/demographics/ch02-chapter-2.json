@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses simple, conversational vocabulary and short, accessible sentences, with light humor, gaming (isekai/LitRPG) tropes, and only a brief, non-graphic mention of death, while its themes of sacrifice, mortality, and fate are handled lightly, making it suitable for teens and crossover adult readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
