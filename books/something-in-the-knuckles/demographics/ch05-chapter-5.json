@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The vocabulary is simple and direct, with short sentences, italicized inner thoughts, and LitRPG-style status screens that make it accessible to younger teen readers, while the mild scenes (lancing an infected wound, pus, a starving wolf family) and themes of survival and compassion are handled without graphic gore or mature content.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
