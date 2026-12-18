@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses simple, direct vocabulary and short sentences, with LitRPG-style game mechanics (Item Box, mana, Appraisal, guild quest notices) and light humor, while the scene intensity stays low, limited to minor knife cuts, a hunted boar and a hint of impending danger, and the themes of survival, self-reliance and powerlessness are accessible to teens and general readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
