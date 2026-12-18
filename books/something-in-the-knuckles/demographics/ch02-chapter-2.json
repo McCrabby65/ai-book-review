@@ -1,8 +1,8 @@
 {
   "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 6-7 Level",
+  "reading_level": "Grade 6-8 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses simple, conversational vocabulary and short, accessible sentences in a lighthearted isekai/LitRPG style with gamer humor, and its themes of death and reincarnation are treated with comic, non-graphic restraint (only a brief mention of being 'pancaked'), making it suitable for teens and up.",
+  "rationale": "The chapter uses simple, conversational vocabulary and short sentences with light humor and isekai/LitRPG tropes (gods, status screens, half-elves), and while it mentions death by a falling log, the scene is non-graphic and thematically straightforward, which suits teen and crossover adult readers.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
