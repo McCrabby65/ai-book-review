@@ -2,7 +2,7 @@
   "target_age_group": "Young Adult (12-18)",
   "reading_level": "Grade 6-7 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses simple, accessible vocabulary and short, direct sentences with light humor in the protagonist's italicized inner thoughts, while the scene intensity is limited to a brief wolf threat and minor scrapes with no graphic content, and the themes center on LitRPG-style survival and game-mechanic progression (status screens, skill levels, mana) typical of isekai fiction aimed at teens and general adult readers.",
+  "rationale": "The chapter uses simple, accessible vocabulary and short, direct sentences in a lighthearted isekai/LitRPG survival style with game-mechanics elements (status screens, skill levels) and a wry internal voice, while its threats (wolves, minor scrapes) are low-intensity with no graphic violence or mature themes, making it best suited to teen readers and up.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
