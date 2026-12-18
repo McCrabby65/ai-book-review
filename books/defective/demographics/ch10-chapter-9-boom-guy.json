@@ -1,8 +1,0 @@
-{
-  "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 7-8 Level",
-  "content_rating": "Mild",
-  "rationale": "The prose uses simple, conversational vocabulary and short dialogue-driven paragraphs with light, sarcastic humor, while the only conflict is a mild setup for a low-stakes goblin-clearing quest, and the portal-fantasy and workplace-jadedness themes are accessible with little complexity or graphic content, which suits a young adult readership with possible crossover to adult readers.",
-  "provider": "anthropic",
-  "model": "claude-sonnet-5-5"
-}
