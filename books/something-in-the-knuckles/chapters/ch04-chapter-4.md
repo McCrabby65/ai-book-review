@@ -146,6 +146,10 @@ Once he was a few feet away from the fire, he set the cooked fish down, then bac
 
 The wolf watched Will for a few seconds before slowly moving toward the fish. Then it reached the fish and tore into it.
 
+<p align="center">
+  <img src="..\images\4-Moonlit-Healing-in-the-Dark-Forest.png" >
+</p>
+
 *I wonder if I can heal it from way over here?*
 
 Will could see that the wolf had a cut in its rear leg. Taking a calming breath, Will envisioned the wound closing and cast Healing. From where he sat, he could see the wound closing. The wolf looked back at her leg, then sprinted off with the last of the fish. Will sagged back against the tree as a wave of exhaustion rolled over him. After a day like this one, his mana had to be nearly gone.
