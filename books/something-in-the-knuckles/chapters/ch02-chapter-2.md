@@ -143,7 +143,7 @@ The view drifted north. The land rose into foothills, then into mountains so tal
 A dragon glided out of the clouds. Even from this distance it was enormous, its scales catching the light like hammered copper. It banked lazily over a ridge, wings spread wide, and disappeared behind the peaks.
 
 <p align="center">
-  <img src="../images/2-Gateway-to-the-Enchanted-Realm.png" >
+  <img src="books/something-in-the-knuckles/images/2-Gateway-to-the-Enchanted-Realm.png" >
 </p>
 
 *Was that a dragon?*
