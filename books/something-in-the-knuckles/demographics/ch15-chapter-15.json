@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 5-6 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses simple vocabulary, short sentences, and straightforward dialogue, while the scene intensity stays low, limited to a chaste kiss, blushing, and mild suspense about a missing friend, and the themes of worry, protectiveness, and LitRPG-style game mechanics (Item Box, Create Base) suit teen and crossover readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
