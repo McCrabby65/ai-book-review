@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Moderate",
+  "rationale": "The vocabulary is simple and the prose direct, with action-driven pacing and LitRPG-style stat blocks (Appraisal, Healing, Item Box) that suit teen and young adult genre readers, while the monster attack, deep claw wounds, heavy bleeding and mild profanity ('hell', 'Crap') add moderate intensity without graphic gore, and the themes of protecting family, sacrifice and magical exhaustion are straightforward.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
