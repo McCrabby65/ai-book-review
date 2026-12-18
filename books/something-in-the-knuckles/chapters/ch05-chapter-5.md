@@ -52,6 +52,10 @@ Will looked back down the blood trail toward the mother. It didn't lead away fro
 
 *She wasn't running. She was coming to me.*
 
+<p align="center">
+  <img src="..\images\5-Elf-Adventurer-Rescues-Wolf-Family.png" >
+</p>
+
 Carefully, Will picked up each of the pups and set them on the wolf. He carried all of them back to his camp. He set the mother wolf to the side of his spot at the fire. Then placed the pups beside her. He got another fire started. Then sat down to watch over the wolves. Will knew that he needed something to feed the pups, but all he had were fruits, nuts, herbs, and roe. *Wait. That's it.*
 
 Will got up and searched around for something to use like a plate. He found a loose section of bark on a fallen tree. Pulling it free, he took it back over to his fire and took the roe out. He put it on the smooth side of the bark and used the dagger to mash it into a paste.
