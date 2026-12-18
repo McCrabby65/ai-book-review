@@ -254,6 +254,21 @@
           "file": "ch13-chapter-13-the-appeals-office.md"
         }
       ]
+    },
+    {
+      "id": "7f2e530",
+      "title": "Reborn and Laying Low: Something in the Knuckles",
+      "tagline": "Book 1",
+      "author": "P. D. McSwain",
+      "genre": "Fantasy",
+      "blurb": "William Rowe died a hero. It wasn't supposed to happen yet.\n\nOne overloaded timber truck on a North Carolina mountain road later, the software developer and martial artist wakes up in the world of Myrrhen. He's in a half-elf's body that used to belong to someone else, a slightly apologetic god is keeping an eye on him, and he has to figure out his magic by trial and error. Mostly error.\n\nWill has a plan for his second life: keep his head down. Live quietly in the forest. Look after the wolf family he's adopted. Make the occasional trip to the frontier town of Brakenford for supplies, and maybe for the only cup of tea in the world, sold by a sharp-tongued cat-folk shopkeeper who sees a lot more in him than he does.\n\nBut the monsters coming out of the wilds aren't behaving like monsters. They aren't hunting. They're running. And Brakenford is right in their path.\n\nSomething in the Knuckles has the whole forest on the move. Will would much rather not be the one to find out what.\n\nSo much for laying low.",
+      "chapters": [
+        {
+          "id": "ch01",
+          "title": "Chapter 1",
+          "file": "ch01.md"
+        }
+      ]
     }
- ]
+  ]
 }
