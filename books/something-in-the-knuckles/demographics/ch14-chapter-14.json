@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses simple, dialogue-driven vocabulary and straightforward sentence structure, with only a light, flirtatious kiss and playful teasing as romantic content, while themes of grief, guilt over a hidden past, and self-worth add moderate emotional depth within a LitRPG-style fantasy framework.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
