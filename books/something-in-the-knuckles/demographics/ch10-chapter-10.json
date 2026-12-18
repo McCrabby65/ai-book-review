@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-8 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses straightforward vocabulary, short dialogue-driven scenes, and LitRPG-style stat windows, with only mild peril implied by monster talk and a dead creature mentioned in passing, and no graphic violence, romance, or heavy themes, which suits a broad teen readership.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
