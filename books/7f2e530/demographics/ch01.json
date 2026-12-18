@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 7-8 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses clear, accessible vocabulary with some technical kayaking terms, and the scenes are low-intensity (a recounted swim, friendly banter, a general store visit), but the adult protagonist (a software developer reflecting on his old martial arts instructor and sending postcards to his family) and the reflective, understated tone point to an adult readership.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
