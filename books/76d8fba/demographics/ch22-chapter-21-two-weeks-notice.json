@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 9-10 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses accessible but wry vocabulary and mild, non-graphic stakes, yet its satirical take on corporate culture (HR cards, resignation etiquette, management jargon like 'runway' and 'framing'), along with the protagonist's weary resignation and reincarnation backstory, depends on adult workplace experience and ironic thematic nuance.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
