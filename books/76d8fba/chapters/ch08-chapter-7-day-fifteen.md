@@ -52,7 +52,7 @@ Sister Agatha went in first, as cleric and lantern-bearer. Her sandal touched th
 
 On her stool, without looking up, Hesper Vane wrote in her ledger: *Commencement. Day 1.*
 
-**Estimated time to clear the Sunken Crypt: 19 days.**
+> **Estimated time to clear the Sunken Crypt: 19 days.**
 
 Mike stepped through the doorway after her, opened his book to the first page, and began to draw.
 
@@ -62,13 +62,13 @@ On the morning of day two, a pigeon arrived.
 
 It landed on a rock at the crypt mouth, fluffed its feathers, and held out one leg with a tiny scroll attached. The scroll bore the boar-on-a-boar seal. Inside, in capitals, it said:
 
-**IS IT DONE YET?**
+> **IS IT DONE YET?**
 
 Mike wrote on his slate *Day 2 of 19. On schedule*, held it up to the pigeon, and released it. The pigeon looked at the slate for a long moment, as if memorizing it, and flew away.
 
 That afternoon, a second pigeon arrived. This one was from Brannoc. The note said:
 
-**WHY NOT?**
+> **WHY NOT?**
 
 Mike held up the same slate.
 
@@ -128,7 +128,7 @@ After that, she tested everything in the antechamber. She didn't mention it. She
 
 Every night, the skill told him the same thing.
 
-**Estimated time to clear the Sunken Crypt: 19 days.**
+> **Estimated time to clear the Sunken Crypt: 19 days.**
 
 On schedule. Exactly on schedule. Just not the schedule anyone had promised.
 
@@ -172,7 +172,7 @@ A small crowd had gathered on the riverbank above to watch. A tribunal was not s
 
 He reached under the table and brought out a slate. A plain, ordinary, school-sized slate, in a wooden frame, that Mike had last seen eight years ago, on the wall of Brannoc's office. On it, in Brannoc's huge, slanting chalk, faded but still legible, it said:
 
-**14 DAYS.**
+> **14 DAYS.**
 
 And underneath, in violet chalk, with a little heart over the *i*:
 
@@ -214,7 +214,7 @@ The Guildmaster's face went through several expressions. Then he slapped the tab
 
 "*Fine*," he said. "Then we'll make sure it's done *fast*."
 
-**Estimated time to clear the Sunken Crypt: 19 days.**
+> **Estimated time to clear the Sunken Crypt: 19 days.**
 
 Mike, for the first time in eight years, felt the skill hesitate. As if it, too, had seen what was coming.
 
@@ -232,7 +232,7 @@ The crowd cheered. They did not know what they were cheering about either.
 
 Mike looked at the twelve. The twelve looked at the crypt. The crypt, which had been dark and quiet and two hundred years old for two hundred years, did not appear to have an opinion.
 
-**Estimated time to clear the Sunken Crypt: 23 days.**
+> **Estimated time to clear the Sunken Crypt: 23 days.**
 
 He briefed them.
 
@@ -250,9 +250,9 @@ And every time one of them asked, another one answered.
 
 Every question took a few minutes to answer. Every answer started a new argument. With every one, the glowing numbers crept upward in front of his eyes.
 
-**Estimated time: 24 days.**
-
-**Estimated time: 25 days.**
+> **Estimated time: 24 days.**
+>
+> **Estimated time: 25 days.**
 
 Somewhere around the privy question, Mike found himself doing the math in his head, the way he had once done it on whiteboards for people who never looked at it.
 
@@ -262,7 +262,7 @@ Seventeen people had a hundred and thirty-six.
 
 And as far as he could tell, the reinforcements were working through all of them in the first afternoon.
 
-**Estimated time: 26 days.**
+> **Estimated time: 26 days.**
 
 They went in on the morning of day sixteen.
 
@@ -334,11 +334,11 @@ The crowd on the riverbank went wild.
 
 Mike, in the dark, closed his eyes.
 
-**Estimated time until Gareth takes credit: already happened.**
+> **Estimated time until Gareth takes credit: already happened.**
 
 Then, while he was still looking at it, the skill quietly recalculated everything. It counted the rubble and the corridors and the sanctum gate, and the five people left, and the hundred and thirty-six ways to disagree that had just gone back down to ten.
 
-**Estimated time to clear the Sunken Crypt: 19 days.**
+> **Estimated time to clear the Sunken Crypt: 19 days.**
 
 Mike stared at it.
 
@@ -362,4 +362,4 @@ They all looked up. Through a crack in the fallen stone no wider than a fist, so
 
 The scroll bore the boar-on-a-boar seal.
 
-**IS IT DONE YET?**
+> **IS IT DONE YET?**
