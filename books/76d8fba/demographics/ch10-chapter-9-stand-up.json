@@ -1,8 +1,8 @@
 {
   "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 7-8 Level",
+  "reading_level": "Grade 7-9 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible vocabulary and short, punchy comedic prose to satirize workplace culture (daily stand-ups) in a fantasy guild setting, with no violence, sexual content, or disturbing themes, though the corporate-satire humor and LitRPG skill-readout conceit will resonate most with older teens and adults.",
+  "rationale": "The chapter uses accessible vocabulary and clean, witty prose to deliver a workplace satire in a fantasy setting, with no violence, sexual content, or disturbing scenes, though the corporate-culture parody (stand-ups, meeting inefficiency) and dry deadpan humor will appeal most to older teens and adults who recognize the references.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
