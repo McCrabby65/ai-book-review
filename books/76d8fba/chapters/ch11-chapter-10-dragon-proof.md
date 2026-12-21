@@ -56,9 +56,9 @@ She turned back to the well-wisher's hat.
 
 Mike went back to his desk. He sat down. He laid the contract flat in front of him, beside Priscilla's wagon, its winking horse, and its sheep in a hat, and he asked the skill.
 
-**Estimated time to build a dragon-proof escort: unknown.**
-
-**Estimated time until the first caravan departs: 7 days.**
+> **Estimated time to build a dragon-proof escort: unknown.**
+> 
+> **Estimated time until the first caravan departs: 7 days.**
 
 One of those numbers, he reflected, was much more useful than the other. Unfortunately, it was the wrong one.
 
@@ -212,9 +212,9 @@ Mike, very briefly, saw a conference room in Raleigh. A sales engineer named Kev
 
 The skill offered its numbers, as it always did.
 
-**Estimated time until the Contraption works: 19 days.**
-
-**Estimated time until the demonstration: 2 days.**
+> **Estimated time until the Contraption works: 19 days.**
+> 
+> **Estimated time until the demonstration: 2 days.**
 
 Nineteen days. Of course it was nineteen. It was always nineteen. Mike was beginning to suspect it was the universe's favorite number, and that the universe was doing it on purpose.
 
@@ -222,7 +222,7 @@ He went down to the Basement and asked the skill a different question. Not how l
 
 The skill considered.
 
-**Estimated fire tolerance: approximately one candle.**
+> **Estimated fire tolerance: approximately one candle.**
 
 Mike stared at the line. Then he went to find Velka.
 
@@ -304,11 +304,11 @@ They rolled downriver for three days, in good weather, along a quiet road, throu
 
 On the second day, he asked the skill, out of pure curiosity: *What was the chance of a dragon attacking this caravan?*
 
-**Estimated probability: 0%.**
-
-**There has not been a dragon within two hundred miles of Brindlemoor in forty years.**
-
-**The last one was killed by Guildmaster Brannoc.**
+> **Estimated probability: 0%.**
+> 
+> **There has not been a dragon within two hundred miles of Brindlemoor in forty years.**
+> 
+> **The last one was killed by Guildmaster Brannoc.**
 
 Mike read that last line twice. Then he looked back up at the empty sky for a long time.
 
@@ -382,7 +382,7 @@ Durgan didn't answer at first. He just pointed.
 
 The great amber cluster labeled *FIRE (MAIN)* was glowing brighter than Mike had ever seen it. Four silvery threads ran up out of it now, to three bells and a wagon. And beside it, in Pip's tiny, careful handwriting, a new brass label had been screwed into the stone, with a single number.
 
-*112%.*
+> *112%.*
 
 "It wasn't built for this," said Durgan. "None of it was built for this."
 
