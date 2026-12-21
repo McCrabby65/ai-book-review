@@ -48,7 +48,7 @@ Rupert beamed. "Chief Ink Officer. Exactly. You've got it." He clapped Mike on t
 
 Mike asked the skill, because he had to.
 
-**Estimated time until Rupert understands what a clerk does: unavailable.**
+> **Estimated time until Rupert understands what a clerk does: unavailable.**
 
 It wasn't *requirements unclear*. It wasn't *requirements contradictory*. For the first time in twenty years, the skill had looked at a question and simply declined to put a number on it.
 
@@ -184,7 +184,7 @@ Lean Six Sigil, Rupert explained, was a *methodology*. It had been developed by 
 
 Mike asked the skill.
 
-**Estimated time to apply a wheel-factory process to a dragon: not applicable.**
+> **Estimated time to apply a wheel-factory process to a dragon: not applicable.**
 
 The first thing, said Rupert, was the belts.
 
