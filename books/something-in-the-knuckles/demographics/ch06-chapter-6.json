@@ -2,7 +2,7 @@
   "target_age_group": "Young Adult (12-18)",
   "reading_level": "Grade 6-7 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses simple, direct vocabulary and short sentences in a LitRPG format with game-style status screens, and the scenes are low-intensity survival and wildlife moments with light humor (wolf pups biting, mild non-sexual nudity for teleportation) and a gentle undercurrent of grief over his mother, making it accessible to teens and adults who enjoy progression fantasy.",
+  "rationale": "The prose uses simple, direct vocabulary and short sentences in a LitRPG survival format with game-style status screens, and the scenes are low-intensity (mild wolf pup bites, incidental non-sexual nudity for teleport mechanics, cooking a rabbit) with light humor and a brief note of grief about his mother, making it accessible to teen and general readers.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
