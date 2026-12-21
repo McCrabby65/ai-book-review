@@ -2,7 +2,7 @@
   "target_age_group": "Young Adult (12-18)",
   "reading_level": "Grade 8-9 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible but witty vocabulary and clean, dialogue-driven prose to satirize corporate jargon within a lighthearted fantasy guild setting, with only mild tension (a debt collector demanding payment) and no graphic violence, sexual content, or strong language, though the business-satire humor may appeal equally to adult readers.",
+  "rationale": "The chapter uses accessible, witty prose and a mostly plain vocabulary, with a few corporate jargon terms like 'in lieu of liquidity' and 'value stream map' that serve the satire. Its stakes of debt, a demon-like creditor, and office-culture parody are non-violent and free of graphic content, though the humor relies on adult workplace concepts that may appeal to adult and crossover readers as well as teens.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
