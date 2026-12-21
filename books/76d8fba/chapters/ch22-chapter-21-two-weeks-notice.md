@@ -20,7 +20,7 @@ He read it over. It was clean, short, and polite. It had no adjectives in it, wh
 
 Then, out of pure habit, he asked the skill.
 
-**Estimated time until your notice period ends: 14 days.**
+> **Estimated time until your notice period ends: 14 days.**
 
 He looked up. Across the dark hall, on the front counter, Malphus's hourglass sat in its little pool of lamplight. Almost half the sand had run through. Four days left.
 
@@ -32,7 +32,7 @@ He picked up the pen. He crossed out *two weeks* and wrote *four days* above it.
 
 He read it again.
 
-*I will continue in my role for four days.*
+> *I will continue in my role for four days.*
 
 It read like a threat. It read like something you'd find pinned to a door with a knife.
 
@@ -74,7 +74,7 @@ There was a pause, during which Mike felt something inside him very quietly give
 
 Mike didn't need to ask. The skill told him anyway, because by now it had a sense of occasion.
 
-**Estimated time until this meeting is relevant: never.**
+> **Estimated time until this meeting is relevant: never.**
 
 "Day eight's fine," said Mike.
 
@@ -178,7 +178,7 @@ Mike stood in the doorway.
 
 It would fall down anyway, on the same day. For different reasons. Because of everything else.
 
-*Seven days, if I stay. Seven days, if I leave.*
+> *Seven days, if I stay. Seven days, if I leave.*
 
 He had thought, last night, that it meant he didn't matter. Now, watching Tam file the seven-contract into the after-noon tray, he thought that maybe it meant something more complicated than that. But he was too tired to work out what.
 
@@ -214,7 +214,7 @@ At two o'clock, Priscilla came down the hall clapping her hands.
 
 Mike, behind Osric's stack, closed his eyes. He didn't have to ask. The skill told him.
 
-**Estimated time to organize a farewell party: 3 hours.**
+> **Estimated time to organize a farewell party: 3 hours.**
 
 It took exactly three hours.
 
@@ -380,13 +380,13 @@ He closed his mouth.
 
 He asked the skill.
 
-*Estimated time until the guild collapses if we make a real plan?*
+> *Estimated time until the guild collapses if we make a real plan?*
 
 The skill paused.
 
 It had hesitated before, once or twice, over the years. But never like this. Every other time, it had answered the way a sum answers: flatly, correctly, and in the end, always. Now there was a gap, like a breath being held. Mike felt it, the way you feel a step that isn't there in the dark.
 
-**Unknown.**
+> **Unknown.**
 
 Mike stared at it.
 
@@ -460,7 +460,7 @@ Downstairs, on the front counter, the sand in Malphus's hourglass kept falling. 
 
 He asked the skill one more time, just to be sure.
 
-**Estimated time until the guild collapses: unknown.**
+> **Estimated time until the guild collapses: unknown.**
 
 Mike blew out the lamp and went home to sleep for four hours.
 
