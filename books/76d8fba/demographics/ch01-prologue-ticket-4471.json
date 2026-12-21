@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 9-10 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter is a workplace satire centered on a burned-out 44-year-old software developer, relying on corporate and tech jargon (route optimization, code review, deployments, accountability gaps) and on adult experiences like job burnout and management dysfunction, with sentence structure and vocabulary that are accessible but ironic and dry, while containing no graphic violence, sexual content, or strong profanity.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
