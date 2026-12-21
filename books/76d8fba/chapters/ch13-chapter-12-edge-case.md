@@ -24,7 +24,7 @@ It was a low, steady, rising sound, like a beehive in a stone wall. Mike went an
 
 He stepped back. He waited. And he asked the skill.
 
-**Estimated time until the demon wakes: 46 days.**
+> **Estimated time until the demon wakes: 46 days.**
 
 One day gone. Exactly as promised.
 
@@ -276,7 +276,7 @@ He ran out of breath. He stabbed at item four.
 
 Mike looked at the scroll, and asked the skill, because he couldn't think of anything else to do.
 
-**Estimated time to meet this improvement plan: requirements contradictory.**
+> **Estimated time to meet this improvement plan: requirements contradictory.**
 
 He showed nobody. There was no need.
 
@@ -330,7 +330,7 @@ Then he closed it again, and said nothing.
 
 Mike asked the skill. He wasn't sure what he expected.
 
-**Estimated time until the demon wakes: 49 days.**
+> **Estimated time until the demon wakes: 49 days.**
 
 Four days. Durgan had bought four days back, on his knees, overnight, unpaid, blamed, with a chisel. Mike started to say something, and found he couldn't, and looked at Durgan instead. The dwarf was putting his chisels away in their bag, one by one, very neatly.
 
