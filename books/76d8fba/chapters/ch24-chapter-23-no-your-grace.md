@@ -6,13 +6,13 @@ Not in this life, and not in the last one. He had come close. He had, once, at S
 
 He sat in the war room at seven o'clock on the morning of the sixth day, with the board behind him and two days of sand left in the hourglass downstairs, and he looked at the words in the right-hand column with his own name next to them.
 
-*HARVEST FESTIVAL ESCORT. Tell the Duke. MIKE.*
-
-*DONE MEANS: Mike still alive.*
+> *HARVEST FESTIVAL ESCORT. Tell the Duke. MIKE.*
+> 
+> *DONE MEANS: Mike still alive.*
 
 He asked the skill what would happen if he just walked over there and did it.
 
-**Estimated time until you say yes anyway: 4 minutes.**
+> **Estimated time until you say yes anyway: 4 minutes.**
 
 Mike put his head down on the table for a while.
 
@@ -46,7 +46,7 @@ There was a pause.
 
 Mike asked the skill.
 
-**Estimated time until you say yes anyway: 3 minutes.**
+> **Estimated time until you say yes anyway: 3 minutes.**
 
 It had gone *down*.
 
@@ -70,7 +70,7 @@ Mike opened his mouth.
 
 "Oh, that's *worse*," said Velka.
 
-**Estimated time until you say yes anyway: 90 seconds.**
+> **Estimated time until you say yes anyway: 90 seconds.**
 
 Priscilla got up out of the chair. She handed Mike the spoon, solemnly, the way a general hands over a sword.
 
@@ -98,7 +98,7 @@ Durgan raised one eyebrow by a quarter of an inch.
 
 "I didn't even ask anything," said Durgan.
 
-**Estimated time until you say yes anyway: 11 seconds.**
+> **Estimated time until you say yes anyway: 11 seconds.**
 
 Mike sat down on the floor.
 
@@ -202,7 +202,7 @@ Mike thought about Priscilla at the front counter, eight years ago, on his very 
 
 Mike put the card in his pocket. He asked the skill one question on the way in, because he wanted to know how long he had.
 
-**Estimated time until the steward interrupts you: 30 seconds.**
+> **Estimated time until the steward interrupts you: 30 seconds.**
 
 ---
 
@@ -300,7 +300,7 @@ The Duke considered this. He tapped the tooth on his knee.
 
 Mike opened his mouth to say no. Then he stopped, and asked the skill, because that was the rule, and because a no was only worth something if it was *true*.
 
-**Estimated time for a banner with a golem on it: 2 hours.**
+> **Estimated time for a banner with a golem on it: 2 hours.**
 
 "A banner," said Mike, "yes. But not before the festival. The day after the audit."
 
@@ -478,7 +478,7 @@ He didn't say anything. He just handed Brannoc the letter, and went upstairs.
 
 The war room was empty except for Durgan, who had come up from the Basement for more chalk. He was standing in front of the board, in front of the right-hand column, looking at the line with Mike's name on it.
 
-*HARVEST FESTIVAL ESCORT. Tell the Duke. MIKE. DONE MEANS: Mike still alive.*
+> *HARVEST FESTIVAL ESCORT. Tell the Duke. MIKE. DONE MEANS: Mike still alive.*
 
 Durgan looked around as Mike came in. He looked Mike up and down, carefully, the way he looked at a ward that had taken a hit, checking it for cracks.
 
@@ -500,7 +500,7 @@ He did it slowly. He sat on the edge of his bed, in his small room, and unlaced 
 
 Before he closed his eyes, he asked the skill.
 
-**Estimated time until the night bell rings again: never.**
+> **Estimated time until the night bell rings again: never.**
 
 He slept.
 
