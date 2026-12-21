@@ -278,7 +278,7 @@ There was no chair in the Registrar's room. He sat down on the floor, with his b
 
 He looked at the second line for a very long time.
 
-*On call. In perpetuity.*
+> *On call. In perpetuity.*
 
 He thought about a phone buzzing at 11:52 on a Tuesday night in Raleigh. He thought about Chad's voice: *Mike, buddy*. About a drive through dark streets to a dark office. About a coffee maker, and a new outlet, and the word BREW.
 
@@ -300,7 +300,7 @@ Malphus followed his gaze through the open door toward the counter, and nodded t
 
 Mike looked down at the ledger, and asked the skill.
 
-**Estimated total debt:**
+> **Estimated total debt:**
 
 The numbers began to appear.
 
@@ -308,7 +308,7 @@ They appeared one digit at a time, glowing, in a line. Then they kept appearing.
 
 He closed his eyes. When he opened them, the skill had mercifully given up on the total and offered a simpler line instead.
 
-**Estimated time to repay at current rate: 340 years.**
+> **Estimated time to repay at current rate: 340 years.**
 
 ---
 
@@ -396,9 +396,9 @@ Mike stood in the doorway for a long time.
 
 Then he asked the skill. He already knew what it would tell him. He asked anyway.
 
-**Estimated time until the first payment: 41 days.**
-
-**Estimated time until the demon wakes: 48 days.**
+> **Estimated time until the first payment: 41 days.**
+> 
+> **Estimated time until the demon wakes: 48 days.**
 
 One week apart. Two clocks, ticking toward each other.
 
