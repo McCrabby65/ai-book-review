@@ -16,6 +16,10 @@ Everyone else in line was fully clothed. Some even wore jackets against the autu
 
 A horse snorted right behind him. He turned to see a team of horses and a fancy wagon. There was a well-dressed man sitting beside a rugged fellow who held the reins of the horses. The well-dressed man wore several gaudy rings and held a handkerchief to his nose.
 
+<p align="center">
+  <img src="..\images\7-Frontier-Gate-and-the-Unimpressed-Half-Elf.png" >
+</p>
+
 Will turned back to watch the guards, but heard the well-dressed man behind him. "Look at that half-elf savage."
 
 The farmer's ears went flat at the word "savage."
