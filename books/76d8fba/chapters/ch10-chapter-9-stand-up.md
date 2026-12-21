@@ -46,9 +46,9 @@ They stood for ninety minutes. For eighty of those minutes, Brannoc talked. He t
 
 Mike stood by the window with an elbow in his ear and read the skill.
 
-**Estimated duration: 1 hour, 30 minutes.**
-
-**Estimated useful content: 0 minutes.**
+> **Estimated duration: 1 hour, 30 minutes.**
+>
+> **Estimated useful content: 0 minutes.**
 
 At half past nine, Brannoc clapped his hands. "*Excellent* stand-up, everyone. Same time tomorrow!"
 
@@ -272,11 +272,11 @@ He came back the next day. And the next. Every morning at eight o'clock sharp, t
 
 The skill offered a tally, at the end of the week.
 
-**Time lost to stand-ups this week: 47 adventurer-hours.**
-
-**Quests completed this week: 2.**
-
-**One of these was the dog's.**
+> **Time lost to stand-ups this week: 47 adventurer-hours.**
+>
+> **Quests completed this week: 2.**
+>
+> **One of these was the dog's.**
 
 Mike never found out what that last line meant. He decided he didn't want to.
 
@@ -290,7 +290,7 @@ Sir Roderick Ashvale, of the Order of the Lantern, stood at his chalk mark in fu
 
 Mike, from behind his pillar, watched him with growing concern. He could see the skill flickering faintly in the corner of his eye.
 
-**Estimated time until Sir Roderick falls over: 4 minutes.**
+> **Estimated time until Sir Roderick falls over: 4 minutes.**
 
 He was halfway across the circle, stepping over the dog, when Roderick went down.
 
@@ -352,7 +352,7 @@ He read it again. Then he asked the skill, as clearly as he could, the question 
 
 The answer came slowly, as if the skill were considering it.
 
-**Estimate unavailable. Requirements unclear.**
+> **Estimate unavailable. Requirements unclear.**
 
 Mike stared at the line. He had seen it once before, a lifetime ago, in a cobbler's back room, when he was six years old and thought a desk job at a stable institution sounded like paradise.
 
@@ -400,6 +400,6 @@ The hall cheered. The dog woke up and barked. The Duke raised the dragon tooth. 
 
 And behind the pillar, Mike stood very still while the skill, with what he could only describe as a deep and weary sigh, put up its readout.
 
-**Estimated time to build a dragon-proof escort: unknown.**
-
-**Requirements: dragon-proof.**
+> **Estimated time to build a dragon-proof escort: unknown.**
+>
+> **Requirements: dragon-proof.**
