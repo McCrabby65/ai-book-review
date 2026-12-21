@@ -1,8 +1,8 @@
 {
   "target_age_group": "Middle Grade (8-12)",
-  "reading_level": "Grade 6-7 Level",
+  "reading_level": "Grade 6-8 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible but playful vocabulary, light whimsical fantasy-comedy with no violence or mature content, and gentle satire about bureaucracy and modernization that is understandable to younger readers yet has enough dry wit to appeal to older ones.",
+  "rationale": "The chapter uses playful, accessible vocabulary, slapstick fantasy-satire humor, and a lighthearted bureaucratic-comedy premise with no violence or mature content, though the wry, dry wit and the satire of corporate 'modernization' lean toward older readers who appreciate irony, suggesting a broad middle grade to young adult appeal.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
