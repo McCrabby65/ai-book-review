@@ -2,7 +2,7 @@
   "target_age_group": "Young Adult (12-18)",
   "reading_level": "Grade 8-9 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible but witty vocabulary and light, farcical fantasy-comedy with no graphic violence or mature content, while its workplace-satire references (an office in Raleigh, a logistics job) and dry, ironic humor suggest appeal to older teens and adults.",
+  "rationale": "The chapter uses accessible but witty vocabulary, with light satirical fantasy humor (purple adventurers, an all-caps ducal letter, a corporate-office comparison) and no graphic violence or mature content, though its workplace-satire references and dry irony suit older teens and adults as well.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
