@@ -519,7 +519,8 @@
           "title": "Acknowledgements",
           "file": "ch30-acknowledgements.md"
         }
-      ]
+      ],
+      "publishedToAmazon": true
     }
   ]
 }
