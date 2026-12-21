@@ -1,8 +1,8 @@
 {
   "target_age_group": "Adult (18+)",
-  "reading_level": "Grade 9-10 Level",
+  "reading_level": "Grade 9-11 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible but wry vocabulary and mild, non-graphic stakes, yet its satirical take on corporate culture (HR cards, resignation etiquette, management jargon like 'runway' and 'framing'), along with the protagonist's weary resignation and reincarnation backstory, depends on adult workplace experience and ironic thematic nuance.",
+  "rationale": "The chapter's satire of corporate culture (HR resignation etiquette, consultant-speak like 'four-day runway', the protagonist's reincarnation after a Raleigh office career) depends on adult workplace experience and dry irony, while its vocabulary is accessible, its sentences are clean, and it contains no violence, sexual content, or strong language.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
