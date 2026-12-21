@@ -24,9 +24,9 @@ At the far end of the room, Guildmaster Brannoc was still standing on his table,
 
 The skill flickered in front of Mike's eyes.
 
-**Estimated length of interview: 11 seconds.**
-
-**Actual length of interview: 11 seconds.**
+> **Estimated length of interview: 11 seconds.**
+>
+> **Actual length of interview: 11 seconds.**
 
 It was, Mike thought, the most efficient hiring process he had ever seen, in either world.
 
@@ -172,11 +172,11 @@ Mike had seen this before too. At Synergex, the ticket system had allowed five p
 
 The skill, uninvited as always, did the math.
 
-**Estimated time to clear all posted quests with current staff: 4 years, 7 months, 12 days.**
+> **Estimated time to clear all posted quests with current staff: 4 years, 7 months, 12 days.**
 
 While he was still reading the numbers, Priscilla came out of the hall with three new notices and pinned them on top, beaming.
 
-**Revised estimate: 4 years, 7 months, 26 days.**
+> **Revised estimate: 4 years, 7 months, 26 days.**
 
 "Isn't it wonderful?" she said. "Business is booming!"
 
@@ -198,7 +198,7 @@ Gareth raised a gauntleted fist in salute, marched straight to the quest board o
 
 From the far end of the hall, Brannoc bellowed from his table, "THAT'S the kind of initiative I like to see!"
 
-**Estimated time Gareth will spend on this paperwork: 0 seconds. Estimated time you will: 2 hours.**
+> **Estimated time Gareth will spend on this paperwork: 0 seconds. Estimated time you will: 2 hours.**
 
 Mike looked at the doorway. Then he looked at the Registrar's door. Then he looked at the three empty spaces on the board.
 
@@ -242,7 +242,7 @@ Then the Guildmaster threw back his head and laughed. It was a huge laugh, the l
 
 "Tell you what. Since you're so interested in the board, you can take the URGENT pile. All of it. Sort it out by the end of the week."
 
-**Estimated time to sort the URGENT pile: 3 weeks, 4 days.**
+> **Estimated time to sort the URGENT pile: 3 weeks, 4 days.**
 
 "Yes, sir," Mike said.
 
@@ -250,7 +250,7 @@ Brannoc had already gone back to the Duke's letter. Mike let himself out.
 
 He stood in the empty hall for a while. Then he sat down at his desk, took out a fresh sheet of paper, dipped his quill in black ink, and at the top, in neat letters, wrote:
 
-*The Registrar: A Guide. Page 1.*
+> *The Registrar: A Guide. Page 1.*
 
 Under it, he copied Edwin's note, word for word. It seemed only fair to give him credit.
 
@@ -288,4 +288,4 @@ Mike stood very still, the key in his hand.
 
 The skill chimed, almost cheerfully.
 
-**Estimated time until you find out what's down there: tomorrow, 9:14 a.m.**
+> **Estimated time until you find out what's down there: tomorrow, 9:14 a.m.**
