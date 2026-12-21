@@ -1,8 +1,8 @@
 {
-  "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 7-8 Level",
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 8-9 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses accessible vocabulary and short, clear sentences, while its lighthearted workplace-satire fantasy humor, with a bureaucratic guild and a LitRPG-style skill prompt, contains no graphic violence, sexual content, or disturbing themes, and its jokes about overwork and dysfunctional workplaces appeal to teens and adults alike.",
+  "rationale": "The prose uses accessible vocabulary and light, dry workplace-satire humor with no violence or sexual content, but its themes of bureaucratic dysfunction, corporate euphemism, and a jaded office-worker perspective in a portal-fantasy setting appeal mainly to adult readers with work experience, though older teens could also enjoy it.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
