@@ -404,7 +404,7 @@ Brannoc looked around the hall, as if hoping for rescue. Nobody rescued him. So 
 
 Mike asked the skill.
 
-**Estimated time until Brannoc finishes reading: 40 minutes.**
+> **Estimated time until Brannoc finishes reading: 40 minutes.**
 
 It was one page.
 
@@ -484,7 +484,7 @@ From the Basement hatch came the sound of feet on the ladder, very fast. Pip cam
 
 Mike asked the skill.
 
-**Estimated time until the demon wakes: 47 minutes.**
+> **Estimated time until the demon wakes: 47 minutes.**
 
 Forty-seven minutes. Not tonight. Not tomorrow. Forty-seven minutes. Earlier than the skill had said three days ago, and earlier than the plan had allowed, by almost exactly the hour of slack they'd had. The hour was gone. He'd known it would get used. He hadn't known it would get used all at once.
 
@@ -516,4 +516,4 @@ Mike looked at her.
 
 He asked the skill one last question, though he already knew.
 
-**Estimated time until you need Sister Agatha: now.**
+> **Estimated time until you need Sister Agatha: now.**
