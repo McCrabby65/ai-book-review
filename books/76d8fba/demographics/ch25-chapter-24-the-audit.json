@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Middle Grade (8-12)",
+  "reading_level": "Grade 5-7 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses accessible vocabulary, whimsical humor and gentle similes (a paper stack shifting like a hedge, a 'very boring castle'), with low-stakes bureaucratic tension, no violence or mature content, and light themes of recognition, hidden labor and rivalry, all of which suit middle grade readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
