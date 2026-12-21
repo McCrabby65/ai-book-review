@@ -114,6 +114,10 @@ He swung his club at the gaps between the spines, but its hide was too thick. *C
 
 Will kept dodging the boar trying to think of something he could do against this monster. Then he remembered when the wolf pack attacked.
 
+<p align="center">
+  <img src="..\images\5-Elf-Adventurer-Rescues-Wolf-Family.png" >
+</p>
+
 Will opened Item Box above the boar's path, as far above the boar as he could cast it. He dropped the largest stone he had. It slammed into the head of the boar. Will felt the thud through his feet. The boar squealed, and dust rose around it. The boar seemed stunned, then looked around and saw Will again. It started pawing at the dirt. *Okay, one's not enough.* Will dropped two more large stones from Item Box. One hit the boar on the shoulder and the other on its back. The boar spun around looking for the attacker.
 
 Will took this opportunity to load Item Box with the biggest rock he could find. It came up to Will's waist. *Hope this works.*
