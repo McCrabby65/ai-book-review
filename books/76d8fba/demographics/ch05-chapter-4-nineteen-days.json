@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 9-10 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose uses accessible but witty vocabulary, with no violence, sexual content, or graphic scenes, but its satire of corporate software culture (bug trackers, estimates, dependencies, ticket priorities) depends on adult workplace experience and dry irony that would resonate most with grown readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
