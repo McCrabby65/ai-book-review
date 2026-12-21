@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 8-9 Level",
+  "content_rating": "Mild",
+  "rationale": "The accessible vocabulary and clean, comedic tone point to a broad readership, but the satirical take on workplace bureaucracy, the dry irony about onboarding and burnout, and the isekai-style 'in either world' premise with game-like skill prompts fit adult readers best, and there is no violence, sexual content, or disturbing material.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
