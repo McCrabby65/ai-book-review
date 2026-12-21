@@ -2,7 +2,7 @@
   "target_age_group": "Young Adult (12-18)",
   "reading_level": "Grade 6-7 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses simple, accessible vocabulary and short, direct sentences with a light, humorous tone, while the content is limited to mild fantasy conflict (a past boar fight), light prejudice themes (the 'savage' insult), and LitRPG game mechanics such as Appraisal windows and Item Box, which suit teen readers with some familiarity with gaming tropes.",
+  "rationale": "The chapter uses simple, accessible vocabulary, short paragraphs, and light humor in the form of italicized internal quips, and its LitRPG mechanics (Appraisal windows, levels, skills) and fantasy worldbuilding are easy to follow. Scene intensity is low, limited to a gate-line conversation with mild prejudice from a snobbish merchant and a brief mention of a boar attack, and the themes of discrimination and suspicion toward outsiders are handled with little complexity.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
