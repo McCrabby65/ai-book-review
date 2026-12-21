@@ -126,7 +126,7 @@ The crypt was cold, and damp, and smelled the way it always had, of old stone an
 
 Mike knelt beside it. He didn't need to. He asked the skill anyway.
 
-**Estimated time until the demon wakes: 7 days.**
+> **Estimated time until the demon wakes: 7 days.**
 
 He stood up slowly.
 
@@ -196,11 +196,11 @@ Everyone was there. Brannoc stood at the head of the table. Priscilla sat beside
 
 Brannoc wrote three things on the board.
 
-*1. MALPHUS AUDIT*
-
-*2. DEMON*
-
-*3. HARVEST FESTIVAL*
+> *1. MALPHUS AUDIT*
+> 
+> *2. DEMON*
+> 
+> *3. HARVEST FESTIVAL*
 
 Then, beside each one, he wrote *DAY 7*. Then he stepped back and looked at it, as if hoping it might look better from further away. It did not.
 
@@ -308,7 +308,7 @@ There was one question he had never asked. He had been careful, for years, not t
 
 He asked it now.
 
-**Estimated time until the guild collapses: 7 days.**
+> **Estimated time until the guild collapses: 7 days.**
 
 Mike looked at the words for a while.
 
@@ -316,15 +316,15 @@ Then he laughed. It was not a big laugh. It was the kind of laugh that gets out 
 
 He asked again, in case he'd asked it wrong.
 
-**Estimated time until the guild collapses: 7 days.**
+> **Estimated time until the guild collapses: 7 days.**
 
 The skill was never wrong.
 
 He sat with that for a minute. Then, slowly, he asked one more question. It was a question he had not planned to ask, and once it was in his head, he could not get it out.
 
-*Estimated time until the guild collapses if I quit?*
-
-**7 days.**
+> *Estimated time until the guild collapses if I quit?*
+> 
+> **7 days.**
 
 Mike stared at it.
 
@@ -390,7 +390,7 @@ He read the whole thing again.
 
 Then he sat for a long time in the lamplight, holding the letter in one hand, and listening to the chisel in the Basement, and watching the slow sand fall.
 
-**Estimated time until the guild collapses: 7 days.**
+> **Estimated time until the guild collapses: 7 days.**
 
 Seven days, if he stayed. Seven days, if he left.
 
