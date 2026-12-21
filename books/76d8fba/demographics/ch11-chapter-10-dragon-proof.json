@@ -2,7 +2,7 @@
   "target_age_group": "Adult (18+)",
   "reading_level": "Grade 9-10 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter relies on dry workplace satire (ambiguous contracts, scope creep, upselling tiers, corporate-style 'stand-up' culture) and deadpan irony that suit adult readers familiar with office life, while its vocabulary is moderately sophisticated and its scenes contain no violence, profanity, or sexual content, only gentle comic absurdity.",
+  "rationale": "The chapter uses accessible but sophisticated vocabulary and dry workplace satire (contract fine print, sales upselling, stakeholder requirements gathering, a LitRPG-style skill interface) whose humor depends on adult professional experience, while the scene intensity is very low with no violence, sexual content, or profanity, making it suitable for older teens and adults.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
