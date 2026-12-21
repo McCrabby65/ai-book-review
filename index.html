@@ -471,6 +471,13 @@
           <textarea id="newBookBlurb" rows="6" placeholder="Back-cover copy readers will see on the book's title page (about 100–250 words works best)." class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-slate-100 focus:outline-none focus:border-brand-500 resize-y"></textarea>
           <p class="text-xs text-slate-400 mt-1">Shown to readers on the book's "About this book" page and sent to the AI agents as context.</p>
         </div>
+        <div class="flex items-start gap-2 pt-1">
+          <input type="checkbox" id="newBookPublished" class="mt-1 h-4 w-4 accent-green-600" />
+          <div>
+            <label for="newBookPublished" class="font-medium text-slate-200">Published to Amazon</label>
+            <p class="text-xs text-slate-400">Hides the book from the book list in Reader Mode. You'll still see it in Author Mode.</p>
+          </div>
+        </div>
       </div>
 
       <div class="p-4 border-t border-slate-800 bg-slate-900/50 flex justify-end space-x-2">
@@ -1470,8 +1477,17 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
     }
 
     // --- EMPTY STATES: no books at all, or a book with no chapters ---
+    // Books marked "publishedToAmazon" in books.json are hidden from readers (Reader Mode);
+    // Author Mode always shows every book.
+    function isBookHidden(book) {
+      return state.mode !== 'author' && !!(book && book.publishedToAmazon);
+    }
+    function visibleBooks() {
+      return ((state.booksData && state.booksData.books) || []).filter(b => !isBookHidden(b));
+    }
+
     function libraryStatus() {
-      const books = (state.booksData && state.booksData.books) || [];
+      const books = visibleBooks();
       const book = books.find(b => b.id === state.currentBookId);
       if (!books.length || !book) return 'no-books';
       if (!book.chapters.length) return 'no-chapters';
@@ -1589,7 +1605,24 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
     }
 
     function setMode(mode) {
+      // Leaving Author Mode on a book published to Amazon moves readers off it: ask about unsaved edits first.
+      const openBook = state.booksData && state.booksData.books.find(b => b.id === state.currentBookId);
+      if (mode !== 'author' && openBook && openBook.publishedToAmazon && !confirmDiscardChanges()) return;
       state.mode = mode;
+      if (state.booksData) {
+        // Switching to Reader Mode hides books published to Amazon; move off one if it's open.
+        renderBookDropdown();
+        const current = state.booksData.books.find(b => b.id === state.currentBookId);
+        const shelf = visibleBooks();
+        if ((!current || isBookHidden(current)) && shelf.length) {
+          document.getElementById('bookSelect').value = shelf[0].id;
+          switchBook(shelf[0].id);
+        } else if (current && isBookHidden(current)) {
+          state.currentBookId = null;
+          state.currentChapterId = null;
+          document.getElementById('chapterViewer').innerHTML = '';
+        }
+      }
       const viewBtn = document.getElementById('viewModeBtn');
       const authorBtn = document.getElementById('authorModeBtn');
       const settingsBtn = document.getElementById('settingsBtn');
@@ -1723,16 +1756,17 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
       } catch (e) { state.commentSettings = {}; }
 
       renderBookDropdown();
-      if (state.booksData.books.length > 0) {
+      const shelf = visibleBooks(); // books published to Amazon aren't offered to readers
+      if (shelf.length > 0) {
         // Reopen the book (and chapter) this browser was last reading, if it still exists.
         const last = recallPlace();
         // Old links (?book=<old-id>) still work: an old ID is now the book's folder name.
-        const lastBook = last && (state.booksData.books.find(b => b.id === last.bookId) || state.booksData.books.find(b => b.folder === last.bookId));
+        const lastBook = last && (shelf.find(b => b.id === last.bookId) || shelf.find(b => b.folder === last.bookId));
         if (lastBook) {
           document.getElementById('bookSelect').value = lastBook.id;
           switchBook(lastBook.id, last.chapterId);
         } else {
-          switchBook(state.booksData.books[0].id);
+          switchBook(shelf[0].id);
         }
       }
       updateEmptyState();
@@ -1740,15 +1774,18 @@ No text, captions, speech bubbles, signatures or watermarks in the image.`;
 
     function renderBookDropdown() {
       const select = document.getElementById('bookSelect');
-      if (!state.booksData.books.length) {
+      const books = visibleBooks();
+      if (!books.length) {
         select.innerHTML = `<option value="">No books yet</option>`;
         return;
       }
-      select.innerHTML = state.booksData.books.map(b => {
+      select.innerHTML = books.map(b => {
         const count = state.bookWordCounts[b.id];
         const countStr = count !== undefined ? ` (${count.toLocaleString()} words)` : '';
-        return `<option value="${b.id}">${b.title}${countStr}</option>`;
+        const published = b.publishedToAmazon ? ' — Published to Amazon' : '';
+        return `<option value="${b.id}">${b.title}${countStr}${published}</option>`;
       }).join('');
+      if (books.some(b => b.id === state.currentBookId)) select.value = state.currentBookId;
     }
 
     async function calculateBookWordCount(book) {
@@ -3351,6 +3388,7 @@ ${body}
         author: author,
         genre: genre,
         blurb: blurb,
+        publishedToAmazon: document.getElementById('newBookPublished').checked,
         chapters: [
           { id: firstChapId, title: firstChapTitle, file: firstChapFile }
         ]
@@ -3444,7 +3482,61 @@ ${body}
           ${n ? `<button onclick="startReading()" class="px-5 py-2.5 rounded-lg bg-brand-700 hover:bg-brand-600 text-white text-sm font-medium transition-colors">Start reading →</button>` : ''}
           ${author ? `<button onclick="openEditBookModal()" class="px-4 py-2.5 rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800 text-sm font-medium transition-colors">✎ Edit book details</button>` : ''}
         </div>
+        ${author ? publishedToggleHtml(book) : ''}
         <p id="aboutSaveStatus" class="text-center text-sm text-emerald-400 min-h-[1.25rem]" style="font-family: ui-sans-serif, system-ui, sans-serif;"></p>`;
+    }
+
+    // "Published to Amazon" switch on the About page (Author Mode only).
+    function publishedToggleHtml(book) {
+      const on = !!book.publishedToAmazon;
+      const busy = !!state.savingPublishedFlag;
+      return `
+        <div class="flex items-center justify-center gap-3 mb-3" style="font-family: ui-sans-serif, system-ui, sans-serif;">
+          <button id="publishedToggle" type="button" role="switch" aria-checked="${on}" aria-labelledby="publishedToggleLabel" aria-describedby="publishedToggleHint"
+            onclick="togglePublishedFlag()" ${busy ? 'disabled' : ''}
+            class="relative inline-flex h-6 w-11 shrink-0 items-center rounded-full border transition-colors ${on ? 'bg-brand-700 border-brand-600' : 'bg-slate-700 border-slate-600'} ${busy ? 'opacity-60 cursor-wait' : 'cursor-pointer'} focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+            <span class="inline-block h-4 w-4 rounded-full bg-white shadow transition-transform" style="transform: translateX(${on ? '22px' : '4px'});"></span>
+          </button>
+          <div class="text-left">
+            <span id="publishedToggleLabel" class="text-sm font-medium text-slate-200">Published to Amazon</span>
+            <p id="publishedToggleHint" class="text-xs text-slate-400">${on ? 'Hidden from the book list in Reader Mode.' : 'Shown to readers in Reader Mode.'}</p>
+          </div>
+        </div>`;
+    }
+
+    // Flip the flag and commit books.json; put it back if the commit fails.
+    async function togglePublishedFlag() {
+      const book = state.booksData && state.booksData.books.find(b => b.id === state.currentBookId);
+      if (!book || state.mode !== 'author' || state.savingPublishedFlag) return;
+      if (!(state.settings.ghToken && state.settings.ghOwner && state.settings.ghRepo) || state.patStatus === 'invalid') {
+        alert("To change this, add a GitHub token with write access to the repository in Settings (⚙).");
+        return;
+      }
+      const before = !!book.publishedToAmazon;
+      book.publishedToAmazon = !before;
+      state.savingPublishedFlag = true;
+      const refresh = () => {
+        renderBookDropdown();
+        if (state.viewingAbout && state.currentBookId === book.id) renderAboutPage();
+      };
+      const setStatus = (msg, cls) => { const el = document.getElementById('aboutSaveStatus'); if (el) { el.className = `text-center text-sm min-h-[1.25rem] ${cls}`; el.innerText = msg; } };
+      refresh();
+      setStatus('Saving to GitHub…', 'text-amber-400');
+      let ok = false;
+      try {
+        ok = await commitGitHubFile("books.json", JSON.stringify(state.booksData, null, 2),
+          book.publishedToAmazon ? `Mark '${book.title}' as published to Amazon` : `Mark '${book.title}' as not published to Amazon`);
+      } catch (e) { ok = false; }
+      state.savingPublishedFlag = false;
+      if (!ok) book.publishedToAmazon = before;
+      refresh();
+      if (ok) {
+        setStatus(book.publishedToAmazon ? 'Saved. This book is now hidden from readers.' : 'Saved. This book is now shown to readers.', 'text-emerald-400');
+        const toggle = document.getElementById('publishedToggle');
+        if (toggle) toggle.focus();
+      } else {
+        setStatus("Couldn't save to GitHub. Check your token in Settings (⚙) and try again.", 'text-rose-400');
+      }
     }
 
     function startReading() {
@@ -3464,6 +3556,7 @@ ${body}
     function openNewBookModal() {
       setBookModalMode('create');
       ['newBookTitle', 'newBookTagline', 'newBookAuthor', 'newBookGenre', 'newBookFirstChapter', 'newBookBlurb'].forEach(id => { document.getElementById(id).value = ''; });
+      document.getElementById('newBookPublished').checked = false;
       openModal('newBookModal');
     }
 
@@ -3476,6 +3569,7 @@ ${body}
       document.getElementById('newBookAuthor').value = book.author || '';
       document.getElementById('newBookGenre').value = book.genre || '';
       document.getElementById('newBookBlurb').value = book.blurb || '';
+      document.getElementById('newBookPublished').checked = !!book.publishedToAmazon;
       openModal('newBookModal');
     }
 
@@ -3498,8 +3592,9 @@ ${body}
         return;
       }
 
-      const before = { title: book.title, tagline: book.tagline, author: book.author, genre: book.genre, blurb: book.blurb };
-      Object.assign(book, { title, tagline, author, genre, blurb });
+      const publishedToAmazon = document.getElementById('newBookPublished').checked;
+      const before = { title: book.title, tagline: book.tagline, author: book.author, genre: book.genre, blurb: book.blurb, publishedToAmazon: !!book.publishedToAmazon };
+      Object.assign(book, { title, tagline, author, genre, blurb, publishedToAmazon });
       closeModal('newBookModal');
       setBookModalMode('create');
       renderBookDropdown();
