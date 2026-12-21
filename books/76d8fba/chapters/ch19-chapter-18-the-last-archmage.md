@@ -64,7 +64,7 @@ Thessaly's face lit up as if Mike had finally understood.
 
 Mike asked the skill. He did not expect much.
 
-**Estimated time until Thessaly explains anything: unknown.**
+> **Estimated time until Thessaly explains anything: unknown.**
 
 It was the most honest answer he had heard all day.
 
@@ -100,7 +100,7 @@ Thessaly waved a hand. "Please. I'd never get to it."
 
 Mike broke the seal. Inside was a single line.
 
-*Archmage. Quick favor: can you extend the barrier to cover the new guild stables? Won't take a minute. — B.*
+> *Archmage. Quick favor: can you extend the barrier to cover the new guild stables? Won't take a minute. — B.*
 
 Mike looked out of the window, past the hill of letters, at the city. The barrier shimmered faintly at the edge of the walls. And just beyond it, outside the pale curve of light, sat the long, low roof of the guild's new stables, the ones that had been built eight years ago and warded by Durgan and Pip in nine days and two hours.
 
@@ -190,7 +190,7 @@ Rupert rose. He walked to the slate. He picked up a piece of chalk.
 
 And with a firm, decisive stroke, he ticked the box.
 
-*Knowledge transferred.* ✓
+> *Knowledge transferred.* ✓
 
 "Wonderful session," said Rupert warmly. "Thank you all."
 
@@ -198,7 +198,7 @@ He rang the gong on his way out.
 
 Mike sat in the emptying council room and looked at the tick on the slate for a long time. Then he asked the skill, because he wanted to see it in writing.
 
-**Knowledge transferred: one goat.**
+> **Knowledge transferred: one goat.**
 
 ---
 
@@ -286,7 +286,7 @@ The barrier did not flicker. The walls did not shake. The stone was just a stone
 
 Pip took his hand away. He took out his slate. And in the margin of the barrier map, beside the thirty-first stone, in his neatest, smallest writing, he wrote:
 
-*Stone 31: Joke. Confirmed.*
+> *Stone 31: Joke. Confirmed.*
 
 He was quietly satisfied for the rest of the day.
 
@@ -330,7 +330,7 @@ Mike could hardly breathe. "There's a note on it. Carved into the frame. *Tempor
 
 Mike wrote up the notes that night, at his desk behind Osric's stack: all forty-seven stones, the salt, the low note, the goat, the lines running inward to the guild. He wrote it all out properly, neatly, from the beginning, in a fresh book. At the top of the first page, he wrote its title.
 
-*The City Barrier: A Guide.*
+> *The City Barrier: A Guide.*
 
 And somewhere in the middle of writing it, around the part about Thessaly's apprentices, he stopped, and put down his pen, and sat back in his chair.
 
@@ -428,7 +428,7 @@ Pip did not open it until they were halfway down the stair. Then he stopped on t
 
 Mike read it over his shoulder. It was one line, in thin, spidery, very old letters.
 
-*Footnote: you were right about the north wall. — T.*
+> *Footnote: you were right about the north wall. — T.*
 
 ---
 
@@ -448,9 +448,9 @@ Mike, at his desk, put down his pen.
 
 Then he asked the skill, as he always did.
 
-**Estimated time until the first payment to Malphus: 4 days.**
-
-**Estimated time until the demon wakes: 11 days.**
+> **Estimated time until the first payment to Malphus: 4 days.**
+> 
+> **Estimated time until the demon wakes: 11 days.**
 
 He had barely finished reading it when a small white pigeon with a pink ribbon landed on the corner of his desk and held out its leg.
 
