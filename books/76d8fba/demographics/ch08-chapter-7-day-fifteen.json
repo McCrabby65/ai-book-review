@@ -2,7 +2,7 @@
   "target_age_group": "Adult (18+)",
   "reading_level": "Grade 9-10 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses accessible but wry, sophisticated vocabulary, and its humor rests on adult workplace satire (legacy-system documentation, project timelines, bureaucratic oversight) layered over a fantasy dungeon setting, while the scenes themselves are gentle, with no graphic violence, sexual content, or strong language.",
+  "rationale": "The prose is clear and accessible with light fantasy vocabulary, and the scenes are mild and comedic with no violence, profanity, or sexual content, but the satirical premise of a middle-aged clerk applying legacy-system documentation and project-management habits to a dungeon crawl relies on workplace and corporate irony that appeals mainly to adult readers.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
