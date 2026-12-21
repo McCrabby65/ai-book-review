@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 8-9 Level",
+  "content_rating": "Mild",
+  "rationale": "The comic fantasy tone, clean language, and absence of violence or sexual content suit teen readers, while the bureaucratic satire, dry irony, and office-worker protagonist with an isekai premise add thematic sophistication that also appeals to adults, and the vocabulary is accessible with only occasional terms like 'reinforcements,' 'professional concern,' and 'unimpressed.'",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
