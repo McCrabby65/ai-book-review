@@ -60,7 +60,7 @@ Everyone noticed. Nobody said anything about it.
 
 Mike went to the front of the room. He asked the skill how long this was going to take.
 
-**Estimated retrospective length: 2 hours.**
+> **Estimated retrospective length: 2 hours.**
 
 Sister Agatha raised her hand.
 
@@ -90,17 +90,17 @@ And so they began.
 
 Mike and Pip did the writing. Pip had brought the guild's records up from the archive in a long line of boxes, and Mike pulled them out one at a time and read them, and Pip wrote the three lines on a card in his small, neat hand, and pinned it to the long wall of the war room, in order, left to right.
 
-*The front door is moved to the other wall. Known: it was load-bearing; Durgan objected. Decided: move it anyway.*
-
-*The demon stirs. Known: the Basement had warned about the door. Decided: the Basement's wards are fragile.*
-
-*The Basement is put on a Performance Improvement Scroll.*
+> *The front door is moved to the other wall. Known: it was load-bearing; Durgan objected. Decided: move it anyway.*
+> 
+> *The demon stirs. Known: the Basement had warned about the door. Decided: the Basement's wards are fragile.*
+> 
+> *The Basement is put on a Performance Improvement Scroll.*
 
 They worked their way along the wall. And Rupert walked along behind them.
 
 He did it very casually. He had his sheet of yellow squares in one hand. Every time Pip pinned up a card, Rupert stepped up beside it, peeled off one of his little squares, and stuck it on the bottom corner, with a gentle, helpful pat.
 
-*ROOT CAUSE: COMMUNICATION.*
+> *ROOT CAUSE: COMMUNICATION.*
 
 He did it on the door card. He did it on the demon card. He did it on the scroll card. He did it on the next six cards, all the way along the wall, until every single event on it had a small yellow square on the corner saying the same word.
 
@@ -376,7 +376,7 @@ It was the seal. It ran along the top of the window and up onto the ceiling, whe
 
 At the very end, in a different color of ink, was the last card. Pip had written it the night before.
 
-*Root cause: the seal was anchored to the front door. The door was moved. Found in: a story about a goat.*
+> *Root cause: the seal was anchored to the front door. The door was moved. Found in: a story about a goat.*
 
 Mike stood under it and looked up.
 
@@ -564,7 +564,7 @@ It had been two hours. Exactly.
 
 There was only one thing left that he wanted to know. He asked it quietly, looking at the chair under the window.
 
-**Estimated time until Brannoc says something: 1 day.**
+> **Estimated time until Brannoc says something: 1 day.**
 
 Mike nodded to himself, and put the chalk down, and went to find lunch.
 
