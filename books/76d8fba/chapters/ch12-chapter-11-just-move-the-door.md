@@ -16,11 +16,11 @@ The circle applauded. Duchess the sheep, who had wandered in again, bleated. The
 
 Mike, behind his pillar, asked the skill.
 
-**Estimated time to move the door: 1 hour.**
+> **Estimated time to move the door: 1 hour.**
 
 He let out a breath. Then a second line appeared beneath the first, slowly, as though the skill had been thinking it over.
 
-**Estimated time to move the door safely: 3 months, 2 weeks.**
+> **Estimated time to move the door safely: 3 months, 2 weeks.**
 
 Mike looked at the two numbers for a long moment. One hour. Three and a half months. It was, he thought, the purest form of the problem he had ever seen. It was the same door, in the same wall, going to the same place. The only difference between the two numbers was everything you couldn't see.
 
@@ -202,7 +202,7 @@ And near the bottom of the frame, between two runes, tiny and neat, carefully co
 
 Mike saw it as the wizard was cleaning his chisel. He crouched beside the new frame and read it.
 
-*TEMPORARY. REPLACE BEFORE WINTER.*
+> *TEMPORARY. REPLACE BEFORE WINTER.*
 
 He looked up at the wizard. "You copied the note."
 
@@ -234,7 +234,7 @@ The Guildmaster read it through, slowly, with a frown, and Mike braced himself. 
 
 "*Overruled by!*" he said. "Ha! Yes!" He seized his quill, dipped it, and signed the line himself. He didn't just sign it, he *signed* it: an enormous, sweeping signature that ran clean across the bottom of the page and curled back on itself in a great looping flourish, the signature of a man who had once killed a dragon and wanted everyone to know.
 
-*BRANNOC.*
+> *BRANNOC.*
 
 "There," he said, blowing on the ink. "For posterity, lad. Let them see who made the call." He handed it back, beaming. "Decisiveness! That's what leadership is!"
 
@@ -262,9 +262,9 @@ And then, standing alone in the round room with the golem humming quietly beside
 
 The answer came slowly, line by line.
 
-**Estimated time until the demon stirs, once the door is moved: 1 day.**
-
-**Estimated time until it wakes: 47 days.**
+> **Estimated time until the demon stirs, once the door is moved: 1 day.**
+> 
+> **Estimated time until it wakes: 47 days.**
 
 Mike stood very still. Forty-seven days. He had a number. For the first time since the stand-up, he had an actual number, and it was worse than any of the others.
 
