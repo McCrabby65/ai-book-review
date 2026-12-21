@@ -18,11 +18,11 @@ They did, at least, have a way to talk to the outside. On the morning of day sev
 
 They came through the crack in the rubble, the same narrow gap the last one had squeezed through: first the Duke's, in the gray dawn, with its boar-on-a-boar seal and its familiar question.
 
-**IS IT DONE YET?**
+> **IS IT DONE YET?**
 
 Then, at noon, Brannoc's.
 
-**WHY NOT?**
+> **WHY NOT?**
 
 Then, at teatime, a small white one with a pink ribbon. The note was in violet ink and smelled of perfume.
 
@@ -82,7 +82,7 @@ It was tiled in large, square, gray stones. Three of them, Mike saw, were very s
 
 Mike drew it. All three plates. The wires. The gate. The ceiling. An arrow, and the note he'd written on day six, copied over:
 
-*DO NOT DISARM ONE WITHOUT THE OTHERS.*
+> *DO NOT DISARM ONE WITHOUT THE OTHERS.*
 
 Roderick studied the page for a long time. Then he looked at Mike.
 
@@ -166,7 +166,7 @@ In the silence, from far away, Gareth's voice rang out, magnificently undaunted:
 
 The skill glowed gently in front of Mike's eyes.
 
-**Estimated time for Gareth's rescue to reach you: 3 weeks.**
+> **Estimated time for Gareth's rescue to reach you: 3 weeks.**
 
 Mike looked at the cheese. Bertram looked at the cheese. The cheese, which had been divided with great care into three days' worth of wedges, looked very small.
 
@@ -200,9 +200,9 @@ Mike climbed out last. He stood on the riverbank, filthy, exhausted, with a two-
 
 The skill flickered into view.
 
-**Estimated time to clear the Sunken Crypt: 19 days.**
-
-**Elapsed: 19 days, 0 hours.**
+> **Estimated time to clear the Sunken Crypt: 19 days.**
+>
+> **Elapsed: 19 days, 0 hours.**
 
 It was the first time it had ever shown him both.
 
@@ -364,7 +364,7 @@ The dwarf swung his boots off the desk, leaned over, and pulled open a second dr
 
 Carved into the front of the drawer, in neat, square, dwarven letters, was a single word.
 
-*MIKE*
+> *MIKE*
 
 The carving was old. The edges of the letters were smooth and dark with eight years of lamp smoke and hand-oil. It had not been made yesterday, or last week, or this year.
 
@@ -390,4 +390,4 @@ Mike closed his eyes.
 
 The skill, ever helpful, chimed.
 
-**Estimated time until the guild has a daily stand-up: tomorrow, 8:00 a.m.**
+> **Estimated time until the guild has a daily stand-up: tomorrow, 8:00 a.m.**
