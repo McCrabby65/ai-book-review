@@ -1,8 +1,8 @@
 {
-  "target_age_group": "Middle Grade (8-12)",
-  "reading_level": "Grade 5-7 Level",
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
   "content_rating": "Mild",
-  "rationale": "The vocabulary is simple and the tone is whimsical, with humor driven by quirky characters, playful similes and a lighthearted office-fantasy setting. There is no violence, romance or disturbing content, and the themes of teamwork, honesty and challenging a rigid workplace are gentle and accessible, though the workplace and bureaucracy satire may also appeal to older readers.",
+  "rationale": "The chapter uses accessible vocabulary, whimsical humor, and gentle workplace-fantasy stakes with no violence, profanity, or sexual content, while its themes of bureaucracy, collaboration, and institutional reform suit a broad readership from older middle grade through adult.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
