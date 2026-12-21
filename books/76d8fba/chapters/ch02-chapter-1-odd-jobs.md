@@ -10,11 +10,11 @@ Mikel Dobbins. It had reused the surname too. Somewhere, Mike suspected, a deity
 
 The second thing he learned was that \[Accurate Estimation\] did not switch off. It ran constantly, politely, in glowing letters only he could see.
 
-**Estimated time until someone notices you are hungry: 2 hours, 14 minutes.**
-
-**Estimated time until you can hold your own head up: 3 months, 6 days.**
-
-**Estimated time until Father fixes the leaking roof he promised to fix "this weekend": 4 years, 2 months.**
+> **Estimated time until someone notices you are hungry: 2 hours, 14 minutes.**
+>
+> **Estimated time until you can hold your own head up: 3 months, 6 days.**
+>
+> **Estimated time until Father fixes the leaking roof he promised to fix "this weekend": 4 years, 2 months.**
 
 That last one was correct to the day. Mike had to watch the bucket in the corner fill and empty for four years, two months, knowing exactly when it would end and powerless to speed it up. In a way, it was the most familiar thing that had happened to him since he died.
 
@@ -40,7 +40,7 @@ A desk job. A steady paycheck. Paperwork, filing, a quill instead of a sword. Af
 
 The skill considered the question for a long moment.
 
-**Estimate unavailable. Requirements unclear.**
+> **Estimate unavailable. Requirements unclear.**
 
 He chose not to take that as a sign.
 
@@ -60,9 +60,9 @@ Then the baker, Mistress Pell, came by on a Monday afternoon and asked whether s
 
 Mike, who had been sweeping the mill floor, looked over at the great millstone. There was a crack running across it, thin as a hair, which he had pointed out to Oswin twice. The skill hovered over it helpfully.
 
-**Estimated time to grind a full cart of flour with a cracked millstone: 4 days, 3 hours.**
-
-**Estimated time to replace millstone first, then grind: 2 days, 11 hours.**
+> **Estimated time to grind a full cart of flour with a cracked millstone: 4 days, 3 hours.**
+>
+> **Estimated time to replace millstone first, then grind: 2 days, 11 hours.**
 
 "Master Oswin," Mike said carefully, "the stone's cracked. It'll take four days at least. If we replace the stone first, it's faster. Two and a half."
 
@@ -180,11 +180,11 @@ Brunhild set down her hammer. "I make one sword a week."
 
 Mike looked at the cold steel bars stacked by the wall, and the skill obliged.
 
-**Estimated time for 20 quality swords: 20 weeks.**
-
-**Estimated time for 20 swords in 10 days: 10 days (quality not included).**
-
-**Estimated time until those swords break: 3 weeks, 2 days.**
+> **Estimated time for 20 quality swords: 20 weeks.**
+>
+> **Estimated time for 20 swords in 10 days: 10 days (quality not included).**
+>
+> **Estimated time until those swords break: 3 weeks, 2 days.**
 
 The forge did not go dark for ten days. Brunhild hammered through the nights while Mike pumped the bellows until his arms shook. There was no time to fold the steel properly, no time to temper it slowly, no time for a second look at anything. The silver inlay was done by Fennick's cousin, who was a jeweler, and who was drunk.
 
@@ -214,7 +214,7 @@ The skill flickered, as if it wanted to say something about the odds. Mike, for 
 
 His mother had packed him bread and cheese. His father saw him to the door, beaming, and clapped him on the shoulder. "Off to be a guild clerk! When they take you on, we'll build you a proper writing desk at home to celebrate. This weekend."
 
-**Estimated time: 6 years, 3 months.**
+> **Estimated time: 6 years, 3 months.**
 
 Mike hugged him anyway.
 
@@ -236,6 +236,6 @@ Mike stood in the doorway in his one clean shirt and felt every hour of his firs
 
 The skill chimed softly. A line of text he had nearly forgotten, from a beige waiting room a lifetime ago, glowed into view, its countdown almost run out.
 
-**Estimated time until you regret this: 0 years, 0 months, 2 days.**
+> **Estimated time until you regret this: 0 years, 0 months, 2 days.**
 
 Mike took a deep breath, stepped up to the counter, and asked about the clerk position.
