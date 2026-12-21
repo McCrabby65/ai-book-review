@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 7-8 Level",
+  "content_rating": "Mild",
+  "rationale": "The accessible vocabulary, light whimsical humor (a stand-up dog, a sheep named Duchess, a bureaucratic guild), and clear sentence structure suit younger readers, while the eerie imagery of leaning candles, ink turning blood-red, and an awakening demon adds mild suspense without graphic violence, and the satire of bureaucracy and rule-keeping gives it modest thematic depth.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
