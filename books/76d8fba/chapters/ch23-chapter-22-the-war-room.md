@@ -6,7 +6,7 @@ He thought about it. He sat at his desk behind Osric's stack, with Wren's card i
 
 Then he asked the skill how long it would take Brannoc to approve it.
 
-**Estimated time until approval: day eight.**
+> **Estimated time until approval: day eight.**
 
 He tore up the draft.
 
@@ -90,7 +90,7 @@ He sat there for a moment, very still.
 
 Mike went to the head of the table. He did not stand on anything. He did not ring anything. He looked at the clean board, with *WHAT ACTUALLY MATTERS* written across the top in his own handwriting, and he asked the skill one question first, because he wanted to know.
 
-**Estimated meeting length: 47 minutes.**
+> **Estimated meeting length: 47 minutes.**
 
 Forty-seven minutes. Brannoc's shortest meeting had been ninety. Mike looked around the table at the people who did the work: the dwarf who had kept the guild's wards running for nineteen years, the gnome who footnoted everything, the thirteen-year-old who could file with the Registrar, the cleric, the paladin, the mage, and the saleswoman sitting very straight with both hands folded on the table in front of her, as if afraid of what they might do on their own.
 
@@ -118,15 +118,17 @@ Nobody had a good answer. Gareth went away, looking thoughtful, and closed the d
 
 He picked up the chalk and started.
 
-*THE SEAL (DEMON).*
-
-*MALPHUS AUDIT.*
-
-*HARVEST FESTIVAL ESCORT.*
+> *THE SEAL (DEMON).*
+> 
+> *MALPHUS AUDIT.*
+> 
+> *HARVEST FESTIVAL ESCORT.*
 
 "Both golems marching," said Tam, quietly. "In the escort. The Duke said."
 
-Mike wrote it down. *(BOTH GOLEMS.)*
+Mike wrote it down.
+
+> *(BOTH GOLEMS.)*
 
 "The Registrar can't fit through the door," said Pip.
 
@@ -134,13 +136,15 @@ Mike wrote it down. *(BOTH GOLEMS.)*
 
 Pip opened his mouth, closed it again, and wrote a footnote instead.
 
-They went around the table. Mike wrote. *THE FLOAT (CONTRAPTION).* *ARMORY ROOF.* *FEAST.* *SIX GESTURES OF GOODWILL.* Priscilla read them out from her pink notebook, all six of them, in a slightly strained voice. One of them was a pie oven. *CAPE (GARETH).*
+They went around the table. Mike wrote. *THE FLOAT (CONTRAPTION).* *ARMORY ROOF.* *FEAST.* *SIX GESTURES OF GOODWILL.* Priscilla read them out from her pink notebook, all six of them, in a slightly strained voice. One of them was a pie oven. 
+
+> *CAPE (GARETH).*
 
 When they got to the end, Durgan stood up.
 
 He came around the table without a word and held out his hand for the chalk. Mike gave it to him. Durgan walked up to the board, and very slowly, in large, square, careful letters, he wrote:
 
-*MOVE DEMON?*
+> *MOVE DEMON?*
 
 Then he looked at it for a while. Then he underlined it. Once.
 
@@ -152,13 +156,13 @@ He gave the chalk back to Mike and sat down.
 
 He went down the list, one at a time, and asked the skill, and wrote down beside each item exactly what it told him, without rounding up or down or making it sound better.
 
-*THE SEAL: 6 days (Durgan, Pip).*
-
-*AUDIT PREP: 5 days (3 people).*
-
-*FESTIVAL ESCORT: 3 days (whole guild).*
-
-*BOTH GOLEMS MARCHING: impossible (see Pip).*
+> *THE SEAL: 6 days (Durgan, Pip).*
+> 
+> *AUDIT PREP: 5 days (3 people).*
+> 
+> *FESTIVAL ESCORT: 3 days (whole guild).*
+> 
+> *BOTH GOLEMS MARCHING: impossible (see Pip).*
 
 "Oh, we can *absolutely*—" said Priscilla, suddenly, and then stopped, with her mouth still open. Everyone looked at her. She closed her mouth. She looked down at her hands on the table with an expression of deep betrayal, as if they had said it.
 
@@ -166,7 +170,7 @@ He went down the list, one at a time, and asked the skill, and wrote down beside
 
 *FLOAT: 4 days. ARMORY ROOF: 2 days. FEAST: 2 days. GOODWILL GESTURES: 6 days. CAPE: 1 day.*
 
-*MOVE DEMON: 340 years.*
+> *MOVE DEMON: 340 years.*
 
 Pip footnoted every single one. Some of the footnotes had footnotes.
 
@@ -174,13 +178,13 @@ When it was done, Mike stood back. Then he added them up, on the side of the boa
 
 He drew a line under it. He wrote the total.
 
-**Estimated total: 31 days.**
+> **Estimated total: 31 days.**
 
 He did not count the demon. Nobody felt that was unfair.
 
 Mike wrote the other number underneath, the one from the hourglass on the front counter.
 
-*TIME LEFT: 3 days.*
+> *TIME LEFT: 3 days.*
 
 There was a silence.
 
@@ -214,7 +218,7 @@ At that moment the door opened, and Gareth put his head in.
 
 He wrote it at the top of the board, under *WHAT ACTUALLY MATTERS*, in smaller letters:
 
-*WHAT HAPPENS IF WE DON'T DO THIS?*
+> *WHAT HAPPENS IF WE DON'T DO THIS?*
 
 "The seal," he said. "What happens if we don't fix the seal?"
 
@@ -334,7 +338,9 @@ Not the seal. Durgan had the seal. But someone had to go down into the crypt und
 
 "Sir Roderick," said Mike.
 
-He wrote it down. *RODERICK: crypt.*
+He wrote it down.
+
+> *RODERICK: crypt.*
 
 Sir Roderick Ashvale, of the Order of the Lantern, looked at the board. He looked at his own name, and at the word beside it. He went white.
 
@@ -362,15 +368,15 @@ Then Velka, who had been very quiet, said: "How do we know?"
 
 Mike looked at her for a second. Then he drew another line down the board, and wrote a new heading at the top of a new column.
 
-*DONE MEANS.*
+> *DONE MEANS.*
 
 They went down the list again. It took twelve minutes. Mike thought it was possibly the most useful twelve minutes in the history of the guild.
 
-*THE SEAL: Red rune not red.*
-
-*MALPHUS AUDIT: Malphus says "nice margins."*
-
-*BARRIER: No cabbages on the street.*
+> *THE SEAL: Red rune not red.*
+> 
+> *MALPHUS AUDIT: Malphus says "nice margins."*
+> 
+> *BARRIER: No cabbages on the street.*
 
 Sister Agatha had been sitting patiently through all of it, with her hands folded on top of her little cloth bag. Now she cleared her throat.
 
@@ -428,7 +434,7 @@ He went out and closed the door, and they heard him take up a position outside i
 
 He drew a line down the middle of the board, from top to bottom, a long white stripe. On the right side of it, at the top, he wrote two words.
 
-*NOT DOING.*
+> *NOT DOING.*
 
 Everyone looked at it. Somehow it seemed to take up more room on the board than anything else.
 
@@ -448,21 +454,21 @@ Sister Agatha got up from her chair without a word, went to stand beside her, an
 
 Priscilla wrote, in her round, cheerful, bubbly handwriting:
 
-*THE FLOAT.*
+> *THE FLOAT.*
 
 She took a deep breath.
 
-*THE CAPE. THE ARMORY ROOF. THE FEAST.*
+> *THE CAPE. THE ARMORY ROOF. THE FEAST.*
 
 She was going faster now. Her face had gone pale and determined.
 
-*THE GOODWILL GESTURES (ALL SIX).*
+> *THE GOODWILL GESTURES (ALL SIX).*
 
 And then, last, *MOVE DEMON?*, which Durgan watched her write with an expression of deep, private satisfaction.
 
 Then Priscilla stepped back and looked at it. And then, before anybody could stop her, she darted forward and added, at the very top, beside the heading, in very small letters:
 
-*NOT DOING (YET!)*
+> *NOT DOING (YET!)*
 
 Mike took the rag.
 
@@ -506,7 +512,7 @@ He was still there forty minutes later.
 
 Inside, Mike turned back to the board. There was one item left that hadn't gone in either column. Number three.
 
-*HARVEST FESTIVAL ESCORT.*
+> *HARVEST FESTIVAL ESCORT.*
 
 "We can't do it," said Mike. "Not and do the seal. Not and do the audit. The whole guild for three days. It goes over here." He pointed at *NOT DOING*.
 
@@ -528,7 +534,7 @@ He took the chalk. In the *NOT DOING* column, beside *HARVEST FESTIVAL ESCORT*, 
 
 There was one more thing he wanted to know before they finished. He asked the skill.
 
-**Estimated time until Brannoc tries to add something: 4 minutes.**
+> **Estimated time until Brannoc tries to add something: 4 minutes.**
 
 Mike frowned. He looked at the door.
 
@@ -596,7 +602,7 @@ They got up.
 
 Before they left, Mike asked the skill the last question of the meeting.
 
-**Estimated time to complete the plan: 2 days, 22 hours.**
+> **Estimated time to complete the plan: 2 days, 22 hours.**
 
 He stood still for a moment and read it again.
 
