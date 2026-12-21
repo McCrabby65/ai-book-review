@@ -158,15 +158,17 @@ Mike stopped on the steps and stared.
 
 It was not so much a board as a geological formation. Notices had been pinned over other notices, which had been pinned over still older notices, until the whole thing bulged outward like a paper mushroom. And every single one of them, without exception, was stamped in large red letters: **URGENT**.
 
-*URGENT: Wolves harassing sheep, east pasture.*
+> *URGENT: Wolves harassing sheep, east pasture.*
 
-*URGENT: Retrieve heirloom ring from well.*
+> *URGENT: Retrieve heirloom ring from well.*
 
-*URGENT: Mysterious noise in cellar (probably nothing).*
+> *URGENT: Mysterious noise in cellar (probably nothing).*
 
-*URGENT: Clear the Sunken Crypt.* That one was at the very bottom, so old that its paper had gone the color of weak tea and its edges were crumbling.
+> *URGENT: Clear the Sunken Crypt.* That one was at the very bottom, so old that its paper had gone the color of weak tea and its edges were crumbling.
 
-One notice near the top was different from the rest. It had a heavy gold seal, and instead of URGENT it read: *VARRENHOLD — ALWAYS FIRST.*
+One notice near the top was different from the rest. It had a heavy gold seal, and instead of URGENT it read:
+
+> *VARRENHOLD — ALWAYS FIRST.*
 
 Mike had seen this before too. At Synergex, the ticket system had allowed five priority levels. Within six months, every ticket had been set to the highest one, because anything lower never got done. Then someone in management had added a sixth level, called "Critical Plus." Within a month, everything was Critical Plus.
 
