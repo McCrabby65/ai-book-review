@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 8-9 Level",
+  "content_rating": "Mild",
+  "rationale": "The prose is witty and polished, with moderately sophisticated vocabulary (e.g., 'structural,' 'contract devil,' 'registrar') and dry, understated humor. The tension is low and non-violent, resting on a polite devil's quiet menace, and the themes of bureaucracy, belonging, and unexpected camaraderie suit teen readers while still engaging adults.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
