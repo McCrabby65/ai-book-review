@@ -24,7 +24,7 @@ The hall burst into excited chatter. Gareth the Bold was already rolling up his 
 
 Mike asked the skill.
 
-**Estimated time until this metric is gamed: 2 days.**
+> **Estimated time until this metric is gamed: 2 days.**
 
 He read it twice. *Two whole days?* He was almost impressed. At Synergex, the sales team had gamed the new dashboard before the meeting announcing it was over. In his head, quietly, a sentence surfaced from another life, printed in blue letters on the side of a coffee mug that a coworker named Priya had carried to every meeting for three years, and set down in front of every manager who ever proposed a new dashboard.
 
@@ -314,7 +314,7 @@ That evening, Mike went to the Registrar and opened the guild's own ledger to th
 
 He looked at it for a while. Then he asked the skill one last question about the bounty.
 
-**Actual goblin threats eliminated: 0.**
+> **Actual goblin threats eliminated: 0.**
 
 Four thousand silver. Borrowed, at compounding interest, from a devil. For barrels.
 
