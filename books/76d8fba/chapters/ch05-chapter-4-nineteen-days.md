@@ -4,7 +4,7 @@
 
 The Sunken Crypt notice was at the bottom of the URGENT pile, where Mike had left it. He eased it out. The paper was the color of weak tea and so brittle that a corner snapped off in his fingers. Under the red URGENT stamp, in faded ink, it read:
 
-*URGENT: Clear the Sunken Crypt of Varrenhold. Recover the Signet of Aldric Varrenhold, 3rd Duke. Reward: generous.*
+> *URGENT: Clear the Sunken Crypt of Varrenhold. Recover the Signet of Aldric Varrenhold, 3rd Duke. Reward: generous.*
 
 He took it to the back room, knocked three times on the lectern, and asked the Esteemed Registrar for the history.
 
@@ -12,17 +12,17 @@ The golem considered this. Then its quill arm swept the great ledger open, flipp
 
 The entry had been made thirty-one years ago. Under it, in six different hands, were the records of six different parties who had taken the quest. In the column marked *Outcome*, the Registrar's neat, unforgiving script read:
 
-*Party 1: Wet.*
-
-*Party 2: Wetter.*
-
-*Party 3: Wet. Lost boots.*
-
-*Party 4: Did not return. (Returned eleven years later. Wet.)*
-
-*Party 5: Wet.*
-
-*Party 6: Resigned.*
+> *Party 1: Wet.*
+> 
+> *Party 2: Wetter.*
+> 
+> *Party 3: Wet. Lost boots.*
+> 
+> *Party 4: Did not return. (Returned eleven years later. Wet.)*
+> 
+> *Party 5: Wet.*
+> 
+> *Party 6: Resigned.*
 
 Mike read the list twice. Thirty-one years. Six parties. A notice stamped URGENT at the bottom of a pile so old the pile had a trapdoor under it. He thought about the Synergex bug tracker, where a ticket titled *Login page sometimes logs you in as someone else* had been marked CRITICAL for four years, and had been reassigned so many times that its comment thread had outlasted two marriages.
 
