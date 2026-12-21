@@ -4,7 +4,7 @@ Mike arrived at the guild at eight the next morning, sat down at his desk, and f
 
 Overnight, it had grown. He was fairly sure of this, though he had no proof, because nobody had ever counted it. It now filled the alcove behind his desk from floor to shoulder height, a leaning, rustling heap of notices, complaints, and reminders about earlier complaints, all stamped in red. Somewhere near the middle, a mouse had built a nest. The nest was also stamped URGENT.
 
-**Estimated time to sort the URGENT pile: 3 weeks, 4 days, 5 hours.**
+> **Estimated time to sort the URGENT pile: 3 weeks, 4 days, 5 hours.**
 
 Only five hours added overnight, Mike noted. Priscilla must have gone home early.
 
@@ -283,7 +283,7 @@ Durgan cleared his throat roughly and looked at the ceiling. "How long's it take
 
 The skill answered before Mike could even think about it.
 
-**Estimated time to extend wards to the new stables: 9 days, 2 hours.**
+> **Estimated time to extend wards to the new stables: 9 days, 2 hours.**
 
 "Just over nine days," Mike said. It seemed safer to round.
 
@@ -317,7 +317,7 @@ Footsteps thudded away overhead, followed by the slam of an office door.
 
 And in front of Mike's eyes, for the first time since yesterday morning, a familiar line of glowing text drifted into view. It had been counting down quietly since a beige waiting room a lifetime ago.
 
-**Estimated time until you regret this: 0 years, 0 months, 1 day.**
+> **Estimated time until you regret this: 0 years, 0 months, 1 day.**
 
 Mike closed his eyes.
 
