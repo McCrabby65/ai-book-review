@@ -1,8 +1,8 @@
 {
   "target_age_group": "Young Adult (12-18)",
-  "reading_level": "Grade 7-8 Level",
+  "reading_level": "Grade 7-9 Level",
   "content_rating": "Mild",
-  "rationale": "The prose uses accessible vocabulary, short punchy sentences, and gentle comedic fantasy humor (gravy-stained napkin maps, 'Nobody shall pass. Who is a demon.'), while the scene's intensity stays low to moderate, built on suspense and a looming demon without graphic violence, and its themes of documentation, preparation, teamwork, and overcoming a rigid oath carry modest complexity suited to teen and crossover adult readers.",
+  "rationale": "The accessible vocabulary, humorous fantasy tone (a gnome's gravy-stained napkin map, Gareth's awkward 'Who is a demon'), and bloodless high-stakes tension against an awakening demon suit a broad teen audience, while themes of documentation, institutional legacy, and overcoming fear add moderate emotional depth without graphic content.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
