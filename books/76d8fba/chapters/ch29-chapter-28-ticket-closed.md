@@ -136,7 +136,7 @@ The hall was very quiet.
 
 Mike asked the skill.
 
-**Estimated time until someone suggests moving the door again: 4 years, 1 month.**
+> **Estimated time until someone suggests moving the door again: 4 years, 1 month.**
 
 He looked at it for a moment, and then he smiled. Nearly four weeks ago, it had been four years and two months. The clock was still running. It hadn't been reset. Dex hadn't finished the sentence.
 
@@ -272,7 +272,7 @@ Hob stopped and looked down at it.
 
 Mike asked the skill. He didn't even mean to. It was the oldest habit he had in this life, older than the guild, older than Brunhild or the Goose or the mill. It was one of the first things he had ever asked the skill, as a small boy, standing on this same porch, about a writing desk.
 
-**Estimated time until the porch is fixed: 2 years.**
+> **Estimated time until the porch is fixed: 2 years.**
 
 Mike looked at the board. He looked at his father, who was standing in the doorway with his reading glasses pushed up on his forehead and his hands in his pockets, looking at the porch with complete, sincere, total confidence that he was going to fix it this weekend.
 
@@ -386,7 +386,7 @@ The Goddess cleared her throat. She looked very hard at the potted plant.
 
 Mike looked at the page. Then, because he couldn't help it, because he was who he was, he asked the skill.
 
-**Estimated time until this metric is gamed: already.**
+> **Estimated time until this metric is gamed: already.**
 
 He looked at the Goddess. She was still looking at the plant. Her wings had drooped slightly.
 
@@ -398,7 +398,7 @@ He circled 5.
 
 Then, in the margin beside it, in small, plain, neat, ordinary letters, he wrote one word.
 
-*Honestly.*
+> *Honestly.*
 
 He slid the paper back across the desk.
 
@@ -444,7 +444,7 @@ The Goddess raised her eyebrows.
 
 She looked at him for a moment longer. Then she smiled, a real smile, tired and warm and a little surprised, and picked up a large rubber stamp from her desk, and pressed it down hard on the front of his file.
 
-*RESOLVED.*
+> *RESOLVED.*
 
 "You know what I told you," she said, "last time? That the skill would be accurate, but it wouldn't make anyone listen to you?"
 
@@ -466,13 +466,13 @@ And in the air in front of him, the way it had once glowed in front of him a ver
 
 He remembered the first one. He remembered it exactly. *Estimated time until you regret this: 12 years, 0 months, 3 days.* He remembered watching it count down, all through his childhood, through the mill and the scribe's and the Goose and the forge. He remembered standing in the doorway in his one clean shirt as it reached the end.
 
-*0 years, 0 months, 3 days.*
+> *0 years, 0 months, 3 days.*
 
 He had regretted it. Three days later, exactly on time, he had regretted it very much.
 
 The new line said:
 
-**Estimated time until you regret this: never.**
+> **Estimated time until you regret this: never.**
 
 Mike sat and looked at it until it faded.
 
@@ -516,7 +516,7 @@ She turned around and looked across the hall, over the desks and the clerks and 
 
 Mike asked the skill.
 
-**Estimated time to do this properly: 11 weeks.**
+> **Estimated time to do this properly: 11 weeks.**
 
 He sighed. He couldn't help smiling. A dragon-proof caravan, four hundred miles, through mountains, with a pie oven. It was going to be a very long eleven weeks. It was going to need a list, and a ranking, and an owner for every item, and a column called *NOT DOING* that the merchant was not going to like at all.
 
