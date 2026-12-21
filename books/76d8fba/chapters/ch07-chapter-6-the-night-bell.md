@@ -82,7 +82,9 @@ Over the Duke's shoulder, Mistress Pell's eyes found Mike, and narrowed.
 
 "It *was* four days," said Mistress Pell, to nobody in particular, and went back inside.
 
-Mike stood very still in the cool night air, in front of the bakery, at midnight, with three armed adventurers and a skill that was now displaying, with what felt like deliberate restraint, **Estimated danger: 0.**
+Mike stood very still in the cool night air, in front of the bakery, at midnight, with three armed adventurers and a skill that was now displaying, with what felt like deliberate restraint,
+
+> **Estimated danger: 0.**
 
 "This," Mike said slowly, "was the urgent escort."
 
@@ -242,7 +244,7 @@ It was the skill that saved him, in the end.
 
 On the eighth day, half-dead with exhaustion, Mike sat at his desk staring at the bell, and thought, the way he had thought about the crypt eight years ago, as clearly as he could: *When will it ring?*
 
-**Estimated time until next bell: 2 hours, 51 minutes.**
+> **Estimated time until next bell: 2 hours, 51 minutes.**
 
 He stared at the line. Then, carefully, he put his head down on his arms.
 
@@ -328,6 +330,6 @@ Mike, at his desk, went very still.
 
 In front of his eyes, a line of text that had been counting down patiently for eight years, through the rest of his growing up and a changelog and a writing desk, finally ran out of time.
 
-**Estimated time until Brannoc remembers this contract: now.**
+> **Estimated time until Brannoc remembers this contract: now.**
 
 And at that exact moment, behind the front counter, all three of the Duke's bells began to ring at once.
