@@ -146,7 +146,7 @@ She looked down at her hands. She took a breath. And then she said something to 
 
 Mike asked the skill.
 
-**Estimated time to clear a twelve-acre field: 9 days.**
+> **Estimated time to clear a twelve-acre field: 9 days.**
 
 "Nine days," said Mike. "Not Monday. The Monday after next."
 
@@ -366,7 +366,7 @@ This was the one behind the desk.
 
 Mike stood in the doorway and asked the skill.
 
-**Estimated time until Brannoc says something: 4 seconds.**
+> **Estimated time until Brannoc says something: 4 seconds.**
 
 Mike counted, in his head.
 
@@ -438,7 +438,7 @@ The waiter came. He was a cheerful, gangly young man with flour on his apron.
 
 Mike, out of pure reflex, out of twenty years of habit, without even meaning to, checked.
 
-**Estimated time until your food arrives: 20 minutes.**
+> **Estimated time until your food arrives: 20 minutes.**
 
 He stared at the words.
 
@@ -478,7 +478,7 @@ The fish came. It was twenty minutes, exactly. It was very good.
 
 They ate it, and talked about nothing, and watched the Contraption float in the dark. And somewhere in the middle of the second glass of wine, Mike looked across the table at Velka, at the candlelight on her face and the soot she had never quite managed to get off her left sleeve, and he felt the old, familiar shape of a question start to form in his head, all by itself, the way they always did.
 
-*Estimated time until—*
+> *Estimated time until—*
 
 He stopped.
 
