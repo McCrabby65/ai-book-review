@@ -2,7 +2,7 @@
   "target_age_group": "Adult (18+)",
   "reading_level": "Grade 9-10 Level",
   "content_rating": "Mild",
-  "rationale": "The chapter uses accessible but wry vocabulary and an ensemble comedic fantasy setting, with no violence or sexual content, while its satire of corporate jargon (retrospectives, psychological safety, root-cause rituals) and reflective themes of blame and institutional failure depend on workplace experience that points to adult readers.",
+  "rationale": "The chapter uses accessible but wry vocabulary and satirizes corporate culture (retrospectives, psychological safety, 'root cause: communication'), a workplace-burnout theme that resonates most with adult readers, while the scene intensity is low, with no violence, sexual content, or strong language, only gentle comic fantasy ensemble banter.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
