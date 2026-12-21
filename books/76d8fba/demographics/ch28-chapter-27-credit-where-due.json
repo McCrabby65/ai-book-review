@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-8 Level",
+  "content_rating": "Mild",
+  "rationale": "The accessible vocabulary, short punchy sentences, gentle workplace-fantasy humor (footnotes, ledgers, a golem registrar), and entirely non-violent, warmhearted scenes suit a broad younger audience, though the dry satire of bureaucracy and the quiet themes of belonging and purpose give it crossover appeal for older readers.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
