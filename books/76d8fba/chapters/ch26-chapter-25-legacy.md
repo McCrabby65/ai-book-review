@@ -36,7 +36,7 @@ The oath of the Order of the Lantern was very simple, and Roderick had never bro
 
 There was no time for that now. Mike knew it. Roderick knew it.
 
-**Estimated time until the demon wakes: 38 minutes.**
+> **Estimated time until the demon wakes: 38 minutes.**
 
 Sir Roderick turned around. He looked at Mike.
 
@@ -134,7 +134,7 @@ From very deep in the dark, there was a pause.
 
 "OH," said the demon. "*YOU*."
 
-**Estimated time until the demon wakes: 9 minutes.**
+> **Estimated time until the demon wakes: 9 minutes.**
 
 ---
 
@@ -154,7 +154,7 @@ There was a groan from every person in the chamber, including, Mike was fairly s
 
 "Bettany was my goat," said Thessaly fondly. "This was, oh, two hundred years ago now. Wonderful goat. Followed me everywhere. She ate *everything*, you know. Ate my spell notes once. Ate a whole hat."
 
-**Estimated time until the demon wakes: 6 minutes.**
+> **Estimated time until the demon wakes: 6 minutes.**
 
 "Sir," said Mike.
 
@@ -170,7 +170,7 @@ Pip was writing. He was writing faster than Mike had ever seen him write, his st
 
 "Well, she fell in love with it, you see. The weathervane. On top of the old mill. Used to stand at the bottom and *bleat* at it, all night—"
 
-**Estimated time until the demon wakes: 2 minutes.**
+> **Estimated time until the demon wakes: 2 minutes.**
 
 The claw had reached the edge of the ring. It closed slowly around one of the gray runes, the last ones still holding, and the rune began, very faintly, to darken.
 
@@ -204,7 +204,7 @@ Everyone stood very still.
 
 Mike asked the skill.
 
-**Estimated time until the demon wakes: 3 days.**
+> **Estimated time until the demon wakes: 3 days.**
 
 He let out a breath he felt like he'd been holding for a week. Around the room, he heard everyone else do the same. One of the Duke's guards sat down on the floor. Sir Roderick leaned on the wall, very carefully, so as not to smudge his chalk.
 
@@ -352,7 +352,7 @@ From his chair beside the Basement hatch, where he had sat through all of it wit
 
 Mike asked the skill.
 
-**Estimated time to move the door back: 41 minutes.**
+> **Estimated time to move the door back: 41 minutes.**
 
 He didn't look at the clock after that. He didn't need to. He just carried his piece of the door, and listened to Rupert drafting, and to Thessaly in his chair telling the honor guard about the weathervane, and to the soft, steady hum of Velka's oldest spell.
 
@@ -398,13 +398,13 @@ Mike went up to the war room.
 
 The board was still there, exactly as they'd left it, a long time ago, it felt like, in a different week. *WHAT ACTUALLY MATTERS.* *1. THE SEAL. DURGAN. DONE MEANS: Red rune not red.* He picked up the chalk and wrote beside it, in small, neat letters:
 
-*DONE.*
+> *DONE.*
 
 He looked at the board for a long time. Every line in the left-hand column now had the same word beside it. *DONE. DONE. DONE (to Tam). DONE. Mike still alive.* The right-hand column, *NOT DOING*, was still there too: the float, the cape, the armory roof, the feast, the six gestures of goodwill, *MOVE DEMON?* Not one of them had been done. And the guild was still standing.
 
 He asked the skill.
 
-**Estimated time until the demon wakes: unknown.**
+> **Estimated time until the demon wakes: unknown.**
 
 Mike stood in the war room and smiled.
 
@@ -414,7 +414,7 @@ It meant the future was *theirs*.
 
 He was about to put the chalk down and go home. Then, out of pure curiosity, because he was who he was and he couldn't help it, he asked one more question.
 
-**Estimated time until someone suggests moving the door again: 4 years, 2 months.**
+> **Estimated time until someone suggests moving the door again: 4 years, 2 months.**
 
 Mike laughed out loud, alone in the war room, at nine o'clock at night.
 
