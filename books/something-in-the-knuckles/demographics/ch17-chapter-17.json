@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 5-6 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses simple, dialogue-heavy prose and everyday vocabulary, with low-intensity scenes limited to mild peril recounted after the fact, light flirtation (a kiss and playful innuendo), and straightforward LitRPG-style fantasy elements like Healing, Appraisal, and Item Box, with little thematic complexity.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
