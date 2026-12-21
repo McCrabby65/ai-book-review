@@ -2,7 +2,7 @@
   "target_age_group": "Adult (18+)",
   "reading_level": "Grade 9-10 Level",
   "content_rating": "Mild",
-  "rationale": "The vocabulary is moderately sophisticated and the plot is built on workplace satire (corporate metrics, Goodhart's Law, gamed incentives), a theme that depends on adult professional experience, while the fantasy violence is only implied through bounty ears and played for dry comedy with no graphic scenes.",
+  "rationale": "The vocabulary is accessible but the humor depends on adult workplace experiences (corporate metrics, Goodhart's Law, manager behavior, debt) and satirical thematic complexity, while the fantasy violence is only implied through goblin ears and handled comically with no graphic content.",
   "provider": "anthropic",
   "model": "claude-sonnet-5-5"
 }
