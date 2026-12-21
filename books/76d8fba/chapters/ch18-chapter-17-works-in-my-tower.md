@@ -8,13 +8,13 @@ Velka's tower stood at the end of Wickstaff Lane, on the scrappy north edge of B
 
 Inside, there were stairs. A great many stairs, spiraling up the inside of the tower in a tight stone corkscrew, past little landings crowded with the debris of a person who thought very fast and cleaned up very rarely. There were shelves of books, most of them open. There were jars of things Mike decided not to look at closely. And on every landing, on every wall, on every flat surface, there were spell drafts, hundreds of them: sheets of paper covered in runes and diagrams and Velka's spiky handwriting, and almost every one of them crossed out.
 
-*Fireball 3.0. NO.*
-
-*Fireball 3.1. Better, but no.*
-
-*Lightning 2.0. Absolutely not. (Eyebrows.)*
-
-*Levitation 4.4. Went through the roof. Literally. Fix roof.*
+> *Fireball 3.0. NO.*
+> 
+> *Fireball 3.1. Better, but no.*
+> 
+> *Lightning 2.0. Absolutely not. (Eyebrows.)*
+> 
+> *Levitation 4.4. Went through the roof. Literally. Fix roof.*
 
 At the very top was a single round room under the round window, with a desk, a narrow bed, and a fat orange cat asleep on a cushion. Pinned along the curve of the wall, unrolled to its full length, was the résumé. Mike had seen it before, under her arm, but never all at once. It went most of the way around the room. Every spell she had ever invented was on it, versioned and dated, from *Spark 0.1 (age six)* to *Buoyancy 6.0 (beta)*, which had been added at the very end in ink so fresh it still shone.
 
@@ -134,7 +134,9 @@ Velka stopped pacing. "Nothing's *different*. It's a tower. It's where I work."
 
 Velka frowned. Then, slowly: "Well. There's a ley line under it. A small one. That's probably why it hums." She waved a hand. "But it's tiny. It wouldn't make a difference."
 
-Mike wrote it down. *1. Ley line under tower. None at dock.*
+Mike wrote it down.
+
+> *1. Ley line under tower. None at dock.*
 
 "The water?"
 
@@ -144,13 +146,13 @@ Mike wrote it down. *1. Ley line under tower. None at dock.*
 
 A pause. "The rain barrel."
 
-*2. Rainwater in basin. River water at dock.*
+> *2. Rainwater in basin. River water at dock.*
 
 "And the wagon itself?"
 
 "It was a *model*, obviously, I wasn't going to bring a whole wagon up eleven flights of stairs—" She stopped.
 
-*3. Model at one-twentieth scale. Full size at dock.*
+> *3. Model at one-twentieth scale. Full size at dock.*
 
 Mike looked at the list. Then he turned it around so she could see it.
 
@@ -252,9 +254,9 @@ Mike and Velka stood at the edge of the pond and looked at it for a long time.
 
 Mike looked down at his notebook. Then he wrote, carefully, in neat letters, at the bottom of the page:
 
-*Test 23. Buoyancy 6.3, with cat. Wagon floated. Nothing else floated.*
-
-*Requirements: one cat.*
+> *Test 23. Buoyancy 6.3, with cat. Wagon floated. Nothing else floated.*
+> 
+> *Requirements: one cat.*
 
 He showed it to her. She looked at it for a long moment.
 
@@ -318,19 +320,19 @@ Nothing else moved. Not the pond, not the horses, not the wheelbarrow.
 
 Mike opened the notebook.
 
-*Test 31. Grandmother's Levitation 1.0, adapted. Wagon floated. Nothing else floated.*
+> *Test 31. Grandmother's Levitation 1.0, adapted. Wagon floated. Nothing else floated.*
 
 "Again," he said.
 
 She did it again. It floated. She did it again. It floated. She did it ten times, in a row, by lantern light, until her voice was hoarse and the horses had gone to sleep, and every single time, the wagon rose from the bottom of the pond, plainly and clumsily and perfectly, and floated.
 
-*Test 32. Floated. Test 33. Floated. Test 34. Floated...*
+> *Test 32. Floated. Test 33. Floated. Test 34. Floated...*
 
 When she finally stopped, Mike handed her the notebook and the pencil. "It needs a name," he said. "For the log."
 
 Velka took the pencil. She thought about it for a moment. Then she wrote, at the bottom of the page, in her spiky handwriting:
 
-*Float 1.0 (beta)*
+> *Float 1.0 (beta)*
 
 She looked at it. It looked exactly like every other name she had ever given a spell.
 
@@ -338,7 +340,7 @@ Mike reached over, very gently, took the pencil from her fingers, and drew one n
 
 Velka looked at the line. She opened her mouth to object. Then she closed it again, and let it stand.
 
-*Float 1.0.*
+> *Float 1.0.*
 
 She stared at the version number for a long time, by lantern light, as if it were written in a language she had never seen. One point oh. Not *beta*, or *alpha*, or *experimental*, or *pre-release*. Just finished. Just tested. Just a thing that worked.
 
@@ -448,9 +450,9 @@ She didn't take it off.
 
 He got back to the guild late. The hall was dark and empty. The three bells hung silent behind the counter, the OMNIFILE stood in the round back room with its slot closed, and the Registrar hummed beside it, deep and steady. Mike sat down at his desk behind Osric's stack and lit his lamp. And because he always did, he asked the skill.
 
-**Estimated time until the first payment to Malphus: 9 days.**
-
-**Estimated time until the demon wakes: 16 days.**
+> **Estimated time until the first payment to Malphus: 9 days.**
+> 
+> **Estimated time until the demon wakes: 16 days.**
 
 Then he noticed the letter.
 
