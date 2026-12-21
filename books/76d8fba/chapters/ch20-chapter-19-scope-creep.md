@@ -44,25 +44,25 @@ The circle applauded. Brannoc rang the gong.
 
 Mike, behind his pillar, asked the skill about each one.
 
-**Estimated time to add flight: 1 day.**
-
-**Estimated time to add a pie oven: 6 hours.**
-
-**Estimated time to add a sword rack: 2 hours.**
-
-**Estimated time to add music: 4 hours.**
-
-**Estimated time to add a seat and bell: 3 hours.**
-
-**Estimated time to add a porridge pot: 1 hour.**
+> **Estimated time to add flight: 1 day.**
+> 
+> **Estimated time to add a pie oven: 6 hours.**
+> 
+> **Estimated time to add a sword rack: 2 hours.**
+> 
+> **Estimated time to add music: 4 hours.**
+> 
+> **Estimated time to add a seat and bell: 3 hours.**
+> 
+> **Estimated time to add a porridge pot: 1 hour.**
 
 Each one was small. Each one, on its own, was entirely reasonable. Mike looked at the six lines and almost felt relieved.
 
 Then a seventh line appeared below them.
 
-**Estimated time to add all six together: unknown.**
-
-**They interact.**
+> **Estimated time to add all six together: unknown.**
+> 
+> **They interact.**
 
 ---
 
@@ -404,9 +404,9 @@ He had been writing things down for eight years. Every single day.
 
 He asked the skill. He knew what it would say.
 
-**Estimated time until the first payment to Malphus: 1 day.**
-
-**Estimated time until the demon wakes: 8 days.**
+> **Estimated time until the first payment to Malphus: 1 day.**
+> 
+> **Estimated time until the demon wakes: 8 days.**
 
 Mike turned the lamp up, pulled the first box of records off the shelf, and began to put them in order.
 
@@ -414,4 +414,4 @@ Some time after midnight, the stack beside him rustled. A small gray hand emerge
 
 It was full of paper. The label on the lid was written in a thin, shaky, old-fashioned hand.
 
-*Fifty-one years. In case. — O.*
+> *Fifty-one years. In case. — O.*
