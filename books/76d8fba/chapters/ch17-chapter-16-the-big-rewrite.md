@@ -16,7 +16,7 @@ It was a golem, but it was nothing like the Registrar. It was tall and slender a
 
 Across its chest, in elegant engraved letters, was its name.
 
-*OMNIFILE.*
+> *OMNIFILE.*
 
 "The OMNIFILE Mark Three," said Master Quint, in a voice like warm syrup. "The most advanced filing golem in the realm. No knocking. No incantations. No *rules*." He gave a delicate little shudder at the word. "Simply hand it your document, and it is filed."
 
@@ -102,11 +102,11 @@ Mike didn't need to ask whose.
 
 He asked the skill something else instead.
 
-**Estimated time to replace the Registrar: 2 days.**
-
-**Estimated time to replace everything the Registrar does: unknown.**
-
-**Undocumented.**
+> **Estimated time to replace the Registrar: 2 days.**
+> 
+> **Estimated time to replace everything the Registrar does: unknown.**
+> 
+> **Undocumented.**
 
 Mike looked down at the bundle of paper in his arms. Three hundred and twelve pages of exactly that, documented.
 
@@ -410,7 +410,7 @@ The paperwork doubled.
 
 Mike asked the skill, because he already knew the answer and wanted to see it written down.
 
-**Estimated time until the guild stops running both: never.**
+> **Estimated time until the guild stops running both: never.**
 
 ---
 
@@ -444,9 +444,9 @@ Durgan opened the drawer marked *MIKE* and laid it inside, beside the other two.
 
 That night, alone at his desk behind Osric's stack, Mike asked the skill the question he had been carefully not asking for two weeks.
 
-**Estimated time until the first payment to Malphus: 12 days.**
-
-**Estimated time until the demon wakes: 19 days.**
+> **Estimated time until the first payment to Malphus: 12 days.**
+> 
+> **Estimated time until the demon wakes: 19 days.**
 
 He looked at the second number for a long time.
 
