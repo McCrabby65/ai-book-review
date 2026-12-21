@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 9-10 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses accessible but wry vocabulary, with workplace-satire humor (changelogs, reorganizations, corporate titles like 'Head of Client Delight') that depends on adult office experience, while scene intensity is low, with no violence or sexual content and only mild thematic weight about aging, burnout, and becoming indispensable.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
