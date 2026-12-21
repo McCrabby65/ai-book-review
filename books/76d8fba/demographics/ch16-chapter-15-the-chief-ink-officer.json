@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Adult (18+)",
+  "reading_level": "Grade 9-10 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses accessible but witty vocabulary and satirizes corporate jargon and workplace dynamics, which depend on adult work experience (a seasoned clerk with twenty years of bosses), with no graphic violence, sexual content, or intense scenes, so the humor and thematic complexity point to adult readers while the content stays mild.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
