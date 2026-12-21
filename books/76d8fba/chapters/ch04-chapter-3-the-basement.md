@@ -26,15 +26,16 @@ He pulled the ring.
 
 A ladder led down into a long, low room with a vaulted stone ceiling. It was lit entirely by runes.
 
-They covered the far wall in glowing lines, thousands of them, blue and gold and a deep amber, branching and rejoining like the roots of an enormous tree. Some pulsed slowly. Some flickered. Here and there, small brass plates had been screwed into the stone beside a cluster of runes, labeled in tiny handwriting: *FIRE. FLOOD. ROOF (NORTH). ROOF (SOUTH, DO NOT TRUST). CHANDELIER (WHY).*
+They covered the far wall in glowing lines, thousands of them, blue and gold and a deep amber, branching and rejoining like the roots of an enormous tree. Some pulsed slowly. Some flickered. Here and there, small brass plates had been screwed into the stone beside a cluster of runes, labeled in tiny handwriting: 
+> *FIRE. FLOOD. ROOF (NORTH). ROOF (SOUTH, DO NOT TRUST). CHANDELIER (WHY).*
 
 Nailed to a post at the foot of the ladder was a wooden sign:
 
-**WARD MAINTENANCE.**
-
-**KNOCK.**
-
-**(DON'T.)**
+> **WARD MAINTENANCE.**
+>
+> **KNOCK.**
+>
+> **(DON'T.)**
 
 There were two desks. At the nearer one sat a dwarf, broad as a barrel, with a beard braided into a long rope and his boots up on the desk, crossed at the ankle. He was reading a pamphlet titled *Ale Through the Ages, Vol. 4*. He did not look up.
 
