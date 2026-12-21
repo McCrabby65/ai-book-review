@@ -72,7 +72,7 @@ The same three people. The same day. Three places. Three top priorities.
 
 The skill flickered into view.
 
-**Estimated time to satisfy all three: requirements contradictory.**
+> **Estimated time to satisfy all three: requirements contradictory.**
 
 "Yes," said Mike to the skill. "Thank you. I'd noticed."
 
@@ -270,11 +270,11 @@ Mike turned. The gauge was still blue, but paler. Much paler. And as they watche
 
 The skill, which had been so tactful all afternoon, made up for it all at once.
 
-**Estimated time until the crypt can be entered: 9 days.**
+> **Estimated time until the crypt can be entered: 9 days.**
 
 And beneath it, a line Mike had been watching count down quietly for eight years:
 
-**Estimated time until Brannoc remembers this contract: 9 days.**
+> **Estimated time until Brannoc remembers this contract: 9 days.**
 
 He climbed the rest of the way up the ladder and came out behind the front counter, thinking hard. And so he was standing there, three feet away, when the main doors swung open and a familiar figure in a black coat with gold buttons swept in.
 
@@ -294,6 +294,6 @@ Mike looked at the slip. He looked at the window, where the afternoon light was 
 
 The skill, helpful as ever, laid it out for him.
 
-**Estimated time until midnight: 6 hours.**
-
-**Estimated escorts available: 0.**
+> **Estimated time until midnight: 6 hours.**
+>
+> **Estimated escorts available: 0.**
