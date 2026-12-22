@@ -54,6 +54,10 @@ Will opened his eyes. He was back in the white space. Same endless white, same p
 
 "You are not here physically. I thought that introductions face to face would be easier."
 
+<p align="center">
+  <img src="..\images\8-Ethereal-Mentor-Gathering-in-Grayscale.png" >
+</p>
+
 "Introductions?"
 
 "Yes. It is time that you met my associates." Beside Aethron, the others appeared. *Wow, neat fade-in effect.*
