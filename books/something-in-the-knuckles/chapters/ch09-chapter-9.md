@@ -10,6 +10,10 @@ She walked out from behind a set of shelves and he saw that it wasn't a hairpiec
 
 "Welcome to Calidia's General Goods. I'm Calidia. What are you looking for today?" she said.
 
+<p align="center">
+  <img src="..\images\9-Awkward-Encounter-at-the-Fantasy-Shop.png" >
+</p>
+
 "Hi, I'm Will. I need a shirt, pants, soap, a cooking pot, salt, pepper, a blanket, a good kitchen knife and a pack to carry it all."
 
 "And tea," said Calidia. "You forgot the tea."
