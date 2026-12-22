@@ -272,6 +272,10 @@ After about ten minutes, the water started steaming. Will added in a scoop of th
 
 The mother wolf returned and brought back another rabbit and dropped it by the fire. Will prepared the rabbit, seasoned it with a bit of salt and pepper and put it on the spit over the fire. The pepper hit the heat and filled the camp with a smell he hadn't realized he'd missed. He kept turning the rabbit every few moments while he watched the pups play. The lightest colored pup was chewing the tea tin to no visible effect. The darkest colored pup was stalking the pup with the white sock. The pup with the white sock was sitting by his mother. When the charcoal colored pup jumped at the white sock pup, it deftly jumped out of the way while the charcoal pup ran into his mother.
 
+<p align="center">
+  <img src="..\images\10-Elf-and-Wolves-by-the-Riverside.png" >
+</p>
+
 That night, Will sat by the fire with the last of the tea, the wolves asleep in a heap beside him. The pendant lay cool against his chest. He thought about goats torn apart, tracks near the north fields and claw marks higher than a man could reach. *I wish there were something I could do.*
 
 The mother wolf lifted her head and stared downstream, ears forward. Will listened and heard nothing but the river. After a long moment, she lowered her head again.
