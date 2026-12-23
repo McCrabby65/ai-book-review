@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 5-6 Level",
+  "content_rating": "Mild",
+  "rationale": "The chapter uses simple, dialogue-driven prose and everyday vocabulary, with low-intensity content limited to a lighthearted lovers' misunderstanding, a chaste hug and kiss, and mild profanity ('What the hell?'), while its themes of jealousy, secrecy, and prejudice against beast people, along with its LitRPG-style Appraisal screens, suit a teen audience.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
