@@ -44,6 +44,10 @@ He listened but couldn't hear anything unusual. He stood up and walked over to w
 
 The wolf led Will to an old oak with a trunk as wide as a cart and claw marks at least ten feet up from the base. The claws were as wide as Will's hand. He reached up as high as he could and spread his fingers. The gashes were still a good three feet above his fingertips. Just like the ones on the dead Thornback.
 
+<p align="center">
+  <img src="..\images\11-Giant-Claw-Marks-in-the-Ancient-Forest.png" >
+</p>
+
 He looked at the mother wolf.
 
 *Do I need to move their den? Wait! They're wolves. They know more about this forest than I do.*
