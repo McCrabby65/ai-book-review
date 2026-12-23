@@ -10,6 +10,10 @@ The shape in the trees stopped, then turned toward the light. Will got a glimpse
 
 There was the sound of breaking branches, then a hand the size of a car tire swung out of the trees toward Norn. Merrik leaped to cover Norn. Will heard the sound of something wet hitting something hard. Then Merrik and Norn were not there.
 
+<p align="center">
+  <img src="..\images\12-Manga-Nightfall-Boulder-Against-the-Ogre.png" >
+</p>
+
 "No!" Will thrust his arm up, opened his Item Box above the thing and dropped the boulder that had killed the Thornback Boar. It hit the thing square on the nose. It grunted, shook its head like a wet dog, and crashed back into the trees.
 
 Will ran in the direction he had last seen Merrik and Norn, looking around frantically. "Merrik! Norn!"
