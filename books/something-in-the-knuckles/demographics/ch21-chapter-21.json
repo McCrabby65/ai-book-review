@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-7 Level",
+  "content_rating": "Moderate",
+  "rationale": "The prose uses simple, direct vocabulary and short action-driven paragraphs with italicized internal thoughts and light humor, while the scene intensity (an arrow wound, vomiting, monster stampedes, characters beaten unconscious, a bear killed in one thrust) is moderately violent but not graphic, and the themes of teamwork, loyalty, and LitRPG-style game mechanics (Item Box, spells) are straightforward and accessible to teens.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
