@@ -1,0 +1,8 @@
+{
+  "target_age_group": "Young Adult (12-18)",
+  "reading_level": "Grade 6-8 Level",
+  "content_rating": "Moderate",
+  "rationale": "The vocabulary is plain and accessible, with short, direct sentences and light humor in the protagonist's italicized inner thoughts, while the LitRPG elements (Item Box, status windows) and fantasy-adventure action with monster combat, a bleeding wound, and high-stakes town defense are intense but non-graphic, and the themes of protecting loved ones and using clever problem-solving suit teen readers and crossover adult fans of the genre.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5"
+}
